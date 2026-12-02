@@ -1,0 +1,1 @@
+{"facts": [], "fits": [{"estimator": "Pipeline", "index_sha256": "33bab74a3567ec0261e509effc9d430860e76b92bbaf38ba7b55352001ea5784", "partition": "train"}], "metrics": [{"ci": null, "name": "roc_auc_ovr", "split": "val", "value": 0.9943072795323381}], "outputs": [{"caption": "", "kind": "model", "name": "alternative_model.pkl"}]}

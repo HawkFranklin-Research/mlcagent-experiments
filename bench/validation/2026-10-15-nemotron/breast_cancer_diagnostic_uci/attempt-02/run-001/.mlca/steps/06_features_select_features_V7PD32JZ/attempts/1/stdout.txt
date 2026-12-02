@@ -1,0 +1,1 @@
+Train samples: 341, features after preprocessing: 30, selected k: 20

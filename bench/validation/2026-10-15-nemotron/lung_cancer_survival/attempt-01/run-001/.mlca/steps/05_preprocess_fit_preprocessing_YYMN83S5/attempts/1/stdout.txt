@@ -1,0 +1,4 @@
+Train shape: (136, 11)
+Val shape: (45, 11)
+Numeric features: 11
+Categorical features: 0

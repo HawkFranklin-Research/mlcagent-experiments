@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/runs/_smoke/heart-nemotron-4/run-001/.mlca/steps/09_validate_score_validation_QK567XK3/attempts/2/script.py", line 82, in <module>
+    main()
+    ~~~~^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/runs/_smoke/heart-nemotron-4/run-001/.mlca/steps/09_validate_score_validation_QK567XK3/attempts/2/script.py", line 17, in main
+    raise ValueError("Validation data (X_val, y_val) not found in inputs.")
+ValueError: Validation data (X_val, y_val) not found in inputs.

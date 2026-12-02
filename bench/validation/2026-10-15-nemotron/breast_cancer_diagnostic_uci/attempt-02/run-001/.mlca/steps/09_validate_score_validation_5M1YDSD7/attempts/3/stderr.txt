@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/breast_cancer_diagnostic_uci/attempt-02/run-001/.mlca/steps/09_validate_score_validation_5M1YDSD7/attempts/3/script.py", line 125, in <module>
+    main()
+    ~~~~^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/breast_cancer_diagnostic_uci/attempt-02/run-001/.mlca/steps/09_validate_score_validation_5M1YDSD7/attempts/3/script.py", line 77, in main
+    prob_val = model.predict_proba(X_val_sel_df)[:, pos_idx]
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/breast_cancer_diagnostic_uci/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/pipeline.py", line 925, in predict_proba
+    Xt = transform.transform(Xt)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/breast_cancer_diagnostic_uci/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/utils/_set_output.py", line 327, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/breast_cancer_diagnostic_uci/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/compose/_column_transformer.py", line 1066, in transform
+    raise ValueError(f"columns are missing: {diff}")
+ValueError: columns are missing: {'fractal_dimension1', 'perimeter2', 'concave_points1', 'radius2', 'fractal_dimension3', 'fractal_dimension2', 'radius1', 'compactness3', 'area2', 'symmetry2', 'smoothness2', 'smoothness3', 'concavity3', 'concave_points3', 'compactness2', 'perimeter3', 'concavity1', 'symmetry1', 'texture2', 'texture3', 'compactness1', 'area3', 'smoothness1', 'radius3', 'concave_points2', 'concavity2', 'perimeter1', 'area1', 'symmetry3', 'texture1'}

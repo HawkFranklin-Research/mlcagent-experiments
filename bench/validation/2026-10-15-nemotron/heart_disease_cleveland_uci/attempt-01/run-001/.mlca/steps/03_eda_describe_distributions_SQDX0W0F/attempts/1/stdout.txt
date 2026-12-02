@@ -1,0 +1,4 @@
+Dataset shape: (303, 15)
+Numeric columns: 15
+Categorical columns: 0
+Summary saved to: distributions.csv

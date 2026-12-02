@@ -1,0 +1,3 @@
+Train shape: (181, 15)
+Val shape: (59, 15)
+Saved alternative_model.pkl

@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-01/run-001/.mlca/steps/09_validate_score_validation_X6CW3S3Z/attempts/1/script.py", line 126, in <module>
+    main()
+    ~~~~^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-01/run-001/.mlca/steps/09_validate_score_validation_X6CW3S3Z/attempts/1/script.py", line 96, in main
+    metrics_df = metrics_df[["model", "metric", "value", "threshold"]]
+                 ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-01/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/frame.py", line 4384, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-01/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 6302, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-01/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 6352, in _raise_if_missing
+    raise KeyError(f"None of [{key}] are in the [{axis_name}]")
+KeyError: "None of [Index(['model', 'metric', 'value', 'threshold'], dtype='str')] are in the [columns]"

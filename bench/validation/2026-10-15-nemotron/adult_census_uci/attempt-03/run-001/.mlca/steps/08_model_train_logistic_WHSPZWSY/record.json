@@ -1,0 +1,1 @@
+{"facts":[],"figures":[],"metrics":[],"outputs":[{"caption":"","kind":"model","name":"model.pkl","path":".mlca/steps/08_model_train_logistic_WHSPZWSY/outputs/model.pkl","sha256":"53078f6e2f1ff0ecfe8d402cc95496f6ab59f3c2ac8f7874763aff26abffe8aa","size":6080}],"step_id":"08_model_train_logistic_WHSPZWSY","wall_time_s":41.89847196200026}

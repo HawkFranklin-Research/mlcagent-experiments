@@ -1,0 +1,1 @@
+{"facts":[],"figures":[],"metrics":[],"outputs":[{"caption":"","kind":"report","name":"split.json","path":".mlca/steps/04_split_freeze_stratified_2J2Y0ZFT/outputs/split.json","sha256":"83b2f501078576c50e7e6afa32b556b099c26efa6b141d576094f421120ba644","size":1151}],"step_id":"04_split_freeze_stratified_2J2Y0ZFT","wall_time_s":0.20389802899990173}

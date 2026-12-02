@@ -1,0 +1,206 @@
+{
+  "updated_utc": "2026-10-14T22:36:17.600147+00:00",
+  "kind": "development_validation_not_paper_measurements",
+  "audits": [
+    {
+      "dataset": "heart_disease_cleveland_uci",
+      "attempt": "attempt-01",
+      "integrity": "verified",
+      "records": 248,
+      "last_failed_event": "validate",
+      "last_failure_category": "runtime_error:ValueError"
+    },
+    {
+      "dataset": "heart_disease_cleveland_uci",
+      "attempt": "attempt-02",
+      "integrity": "verified",
+      "records": 287,
+      "last_failed_event": "test",
+      "last_failure_category": "runtime_error:ValueError"
+    },
+    {
+      "dataset": "heart_disease_cleveland_uci",
+      "attempt": "attempt-03",
+      "integrity": "verified",
+      "records": 319,
+      "last_failed_event": "interpret",
+      "last_failure_category": "runtime_error:ValueError"
+    },
+    {
+      "dataset": "heart_disease_cleveland_uci",
+      "attempt": "attempt-04",
+      "integrity": "verified",
+      "records": 245,
+      "last_failed_event": "validate",
+      "last_failure_category": "runtime_error:ValueError"
+    },
+    {
+      "dataset": "breast_cancer_diagnostic_uci",
+      "attempt": "attempt-01",
+      "integrity": "verified",
+      "records": 76,
+      "last_failed_event": "data",
+      "last_failure_category": "runtime_error:TypeError"
+    },
+    {
+      "dataset": "breast_cancer_diagnostic_uci",
+      "attempt": "attempt-02",
+      "integrity": "verified",
+      "records": 237,
+      "last_failed_event": "validate",
+      "last_failure_category": "runtime_error:ValueError"
+    },
+    {
+      "dataset": "breast_cancer_diagnostic_uci",
+      "attempt": "attempt-03",
+      "integrity": "verified",
+      "records": 269,
+      "last_failed_event": "validate",
+      "last_failure_category": "runtime_error:ValueError"
+    },
+    {
+      "dataset": "dry_bean_uci",
+      "attempt": "attempt-01",
+      "integrity": "verified",
+      "records": 262,
+      "last_failed_event": "validate",
+      "last_failure_category": "static_check"
+    },
+    {
+      "dataset": "dry_bean_uci",
+      "attempt": "attempt-02",
+      "integrity": "verified",
+      "records": 321,
+      "last_failed_event": "test",
+      "last_failure_category": "runtime_error:ValueError"
+    },
+    {
+      "dataset": "adult_census_uci",
+      "attempt": "attempt-01",
+      "integrity": "verified",
+      "records": 95,
+      "last_failed_event": null,
+      "last_failure_category": null
+    },
+    {
+      "dataset": "adult_census_uci",
+      "attempt": "attempt-02",
+      "integrity": "verified",
+      "records": 74,
+      "last_failed_event": "data",
+      "last_failure_category": "runtime_error:TypeError"
+    },
+    {
+      "dataset": "adult_census_uci",
+      "attempt": "attempt-03",
+      "integrity": "verified",
+      "records": 261,
+      "last_failed_event": "model",
+      "last_failure_category": "runtime_error:TypeError"
+    },
+    {
+      "dataset": "lung_cancer_survival",
+      "attempt": "attempt-01",
+      "integrity": "verified",
+      "records": 166,
+      "last_failed_event": "features",
+      "last_failure_category": "runtime_error:UnicodeDecodeError"
+    },
+    {
+      "dataset": "lung_cancer_survival",
+      "attempt": "attempt-02",
+      "integrity": "verified",
+      "records": 170,
+      "last_failed_event": "features",
+      "last_failure_category": "runtime_error:KeyError"
+    },
+    {
+      "dataset": "lung_cancer_survival",
+      "attempt": "attempt-03",
+      "integrity": "verified",
+      "records": 161,
+      "last_failed_event": "features",
+      "last_failure_category": "fit_rule"
+    },
+    {
+      "dataset": "lung_cancer_survival",
+      "attempt": "attempt-04",
+      "integrity": "verified",
+      "records": 224,
+      "last_failed_event": "model",
+      "last_failure_category": "runtime_error:KeyError"
+    },
+    {
+      "dataset": "gbsg2_breast_cancer_survival",
+      "attempt": "attempt-01",
+      "integrity": "verified",
+      "records": 178,
+      "last_failed_event": "features",
+      "last_failure_category": "runtime_error:KeyError"
+    },
+    {
+      "dataset": "gbsg2_breast_cancer_survival",
+      "attempt": "attempt-02",
+      "integrity": "verified",
+      "records": 161,
+      "last_failed_event": "features",
+      "last_failure_category": "fit_rule"
+    },
+    {
+      "dataset": "gbsg2_breast_cancer_survival",
+      "attempt": "attempt-03",
+      "integrity": "verified",
+      "records": 174,
+      "last_failed_event": "features",
+      "last_failure_category": "runtime_error:ConvergenceError"
+    }
+  ],
+  "usage_all_attempts": {
+    "requests": 417,
+    "partial": false,
+    "input_tokens": 643969,
+    "unknown_input_tokens_requests": 0,
+    "output_tokens": 674880,
+    "unknown_output_tokens_requests": 0,
+    "reasoning_tokens": 512209,
+    "unknown_reasoning_tokens_requests": 0,
+    "cached_tokens": 41184,
+    "unknown_cached_tokens_requests": 0,
+    "cache_write_tokens": 0,
+    "unknown_cache_write_tokens_requests": 0,
+    "cost_usd": 0.0,
+    "unknown_cost_usd_requests": 0,
+    "upstream_cost_usd": 0,
+    "unknown_upstream_cost_usd_requests": 0,
+    "latency_ms": 7164683.543173999,
+    "unknown_latency_ms_requests": 0,
+    "known_cost_usd": 0.0,
+    "unknown_cost_requests": 0
+  },
+  "source_inputs": [
+    {
+      "dataset": "heart_disease_cleveland_uci",
+      "unchanged": true
+    },
+    {
+      "dataset": "breast_cancer_diagnostic_uci",
+      "unchanged": true
+    },
+    {
+      "dataset": "dry_bean_uci",
+      "unchanged": true
+    },
+    {
+      "dataset": "adult_census_uci",
+      "unchanged": true
+    },
+    {
+      "dataset": "lung_cancer_survival",
+      "unchanged": true
+    },
+    {
+      "dataset": "gbsg2_breast_cancer_survival",
+      "unchanged": true
+    }
+  ]
+}

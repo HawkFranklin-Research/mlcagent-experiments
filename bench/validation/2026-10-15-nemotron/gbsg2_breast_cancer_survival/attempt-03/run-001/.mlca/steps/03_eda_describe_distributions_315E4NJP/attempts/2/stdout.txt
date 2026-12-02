@@ -1,0 +1,5 @@
+Data shape: (686, 10)
+Numeric columns: 7
+Categorical columns: 3
+Summary rows: 30
+Saved distributions.csv

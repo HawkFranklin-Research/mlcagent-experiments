@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/steps/11_test_score_test_2Q8R2YK7/attempts/2/script.py", line 117, in <module>
+    main()
+    ~~~~^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/steps/11_test_score_test_2Q8R2YK7/attempts/2/script.py", line 50, in main
+    val_proba = model.predict_proba(X_val_sel)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/pipeline.py", line 925, in predict_proba
+    Xt = transform.transform(Xt)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/utils/_set_output.py", line 327, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/compose/_column_transformer.py", line 1074, in transform
+    Xs = self._call_func_on_transformers(
+        X,
+    ...<3 lines>...
+        routed_params=routed_params,
+    )
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/compose/_column_transformer.py", line 879, in _call_func_on_transformers
+    X=_safe_indexing(X, columns, axis=1),
+      ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/utils/_indexing.py", line 290, in _safe_indexing
+    raise ValueError(
+        "Specifying the columns using strings is only supported for dataframes."
+    )
+ValueError: Specifying the columns using strings is only supported for dataframes.

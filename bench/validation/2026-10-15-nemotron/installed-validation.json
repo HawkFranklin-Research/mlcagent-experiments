@@ -1,0 +1,27 @@
+{
+  "installed_code_checks": "passed",
+  "version": "0.2.0b2",
+  "cli_version": "0.2.0b2",
+  "help_exit_code": 0,
+  "doctor": {
+    "python": "3.13.12",
+    "uv": "/home/prime/.local/bin/uv",
+    "bwrap": "/usr/bin/bwrap",
+    "sandbox_detected": "A (unverified until execution)",
+    "sandbox_guidance": "Level A uses bubblewrap filesystem/network namespaces; capability is confirmed on execution.",
+    "sandbox_allow_level_b": false,
+    "providers": {
+      "navigator_provider": {
+        "kind": "openrouter",
+        "credential_env_present": false,
+        "credential_available": true
+      }
+    },
+    "roles": [
+      "navigator",
+      "worker"
+    ]
+  },
+  "model_calls": 0,
+  "installation": "offline local rebuild, version unchanged"
+}

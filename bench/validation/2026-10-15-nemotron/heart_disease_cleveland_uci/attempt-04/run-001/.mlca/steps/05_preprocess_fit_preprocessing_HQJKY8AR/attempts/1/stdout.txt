@@ -1,0 +1,5 @@
+Train rows: 181
+Val rows: 59
+Numeric features: 14
+Categorical features: 0
+Outcome column(s): ['heart_disease_binary']

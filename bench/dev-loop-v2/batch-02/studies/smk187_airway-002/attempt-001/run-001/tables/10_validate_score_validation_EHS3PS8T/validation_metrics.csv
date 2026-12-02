@@ -1,0 +1,9 @@
+model,metric,value,threshold
+08_model_train_logistic_1JG6Z9GW,roc_auc,0.6053,
+08_model_train_logistic_1JG6Z9GW,pr_auc,0.5769,
+08_model_train_logistic_1JG6Z9GW,balanced_accuracy,0.6711,0.1886
+08_model_train_logistic_1JG6Z9GW,brier_score,0.3003,
+09_model_train_alternative_N0C35K8C,roc_auc,0.5058,
+09_model_train_alternative_N0C35K8C,pr_auc,0.5816,
+09_model_train_alternative_N0C35K8C,balanced_accuracy,0.5687,0.3699
+09_model_train_alternative_N0C35K8C,brier_score,0.3842,

@@ -1,0 +1,3 @@
+Dataset shape: (303, 15)
+Numeric features: 14, Categorical: 0
+Saved distributions.csv

@@ -1,0 +1,2 @@
+Dataset shape: 686 rows, 10 columns
+Total missing values: 0

@@ -1,0 +1,4 @@
+Dataset shape: (303, 15)
+Numeric columns: 14
+Categorical columns: 0
+Target distribution: {0: 164, 1: 139}

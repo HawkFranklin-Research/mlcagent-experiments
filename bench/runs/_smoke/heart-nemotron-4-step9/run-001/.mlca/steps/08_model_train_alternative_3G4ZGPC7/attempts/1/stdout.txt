@@ -1,0 +1,2 @@
+Train shape: (181, 15)
+Saved pipeline to alternative_model.pkl

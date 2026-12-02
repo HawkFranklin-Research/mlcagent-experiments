@@ -1,0 +1,1 @@
+{"facts":[],"figures":[],"metrics":[],"outputs":[{"caption":"","kind":"model","name":"alternative_model.pkl","path":".mlca/steps/08_model_train_alternative_N7PXGERA/outputs/alternative_model.pkl","sha256":"a8e0da1cf9269a8c96f83d20cb1a0530faa4e07449ee7269440dc1d324e4c477","size":41549}],"step_id":"08_model_train_alternative_N7PXGERA","wall_time_s":24.34773261500004}

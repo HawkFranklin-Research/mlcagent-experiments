@@ -1,0 +1,6 @@
+{
+  "saved_task_card": "unavailable",
+  "original_task_card_sha256": "8e51f2d7e4d34f10b5ebae8d1ee57bced35d3cccb842eb1c56b55e0ebb9f26bd",
+  "reason": "attempt explicitly interrupted before run_case card snapshot; reconstruction did not match original hash and was not saved",
+  "effective_configuration": "retained in project configuration and RunSnapshot records"
+}

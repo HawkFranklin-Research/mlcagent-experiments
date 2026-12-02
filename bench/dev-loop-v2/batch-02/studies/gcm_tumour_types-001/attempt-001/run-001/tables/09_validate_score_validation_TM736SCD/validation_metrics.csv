@@ -1,0 +1,5 @@
+model,metric,value,threshold
+logistic,roc_auc_ovr,0.8445,
+logistic,macro_f1,0.3754,
+alternative,roc_auc_ovr,0.7663,
+alternative,macro_f1,0.2488,

@@ -1,0 +1,2 @@
+Train rows: 341, Val rows: 113
+Numeric features: 30, Categorical features: 0

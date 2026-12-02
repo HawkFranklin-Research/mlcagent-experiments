@@ -1,0 +1,74 @@
+/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/fitters/coxph_fitter.py:1530: LinAlgWarning: An ill-conditioned matrix detected: slice 0 has rcond = 3.560261688253663e-17.
+  inv_h_dot_g_T = spsolve(-h, g, assume_a="pos", check_finite=False)
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/fitters/coxph_fitter.py", line 1530, in _newton_raphson_for_efron_model
+    inv_h_dot_g_T = spsolve(-h, g, assume_a="pos", check_finite=False)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/scipy/linalg/_basic.py", line 262, in solve
+    _format_emit_errors_warnings(err_lst)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/scipy/linalg/_basic.py", line 42, in _format_emit_errors_warnings
+    raise LinAlgError(
+        f"A singular matrix detected: slice(s) {singular} are singular."
+    )
+numpy.linalg.LinAlgError: A singular matrix detected: slice(s) [0] are singular.
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-03/run-001/.mlca/steps/06_features_select_features_Q0AFETAS/attempts/3/script.py", line 88, in <module>
+    main()
+    ~~~~^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-03/run-001/.mlca/steps/06_features_select_features_Q0AFETAS/attempts/3/script.py", line 64, in main
+    fitted_cox = mlca_runtime.fit_record(
+        cox,
+    ...<4 lines>...
+        event_col=event_col
+    )
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/mlca_runtime/__init__.py", line 171, in fit_record
+    estimator_or_pipeline.fit(X, y, **kwargs) if y is not None else estimator_or_pipeline.fit(X, **kwargs)
+                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/utils/__init__.py", line 56, in f
+    return function(model, *args, **kwargs)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/fitters/coxph_fitter.py", line 290, in fit
+    self._model = self._fit_model(
+                  ~~~~~~~~~~~~~~~^
+        df,
+        ^^^
+    ...<12 lines>...
+        fit_options=fit_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/fitters/coxph_fitter.py", line 610, in _fit_model
+    return self._fit_model_breslow(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/fitters/coxph_fitter.py", line 623, in _fit_model_breslow
+    model.fit(*args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/utils/__init__.py", line 56, in f
+    return function(model, *args, **kwargs)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/fitters/coxph_fitter.py", line 1252, in fit
+    params_, ll_, variance_matrix_, baseline_hazard_, baseline_cumulative_hazard_, model = self._fit_model(
+                                                                                           ~~~~~~~~~~~~~~~^
+        X_norm,
+        ^^^^^^^
+    ...<6 lines>...
+        show_progress=show_progress,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/fitters/coxph_fitter.py", line 1380, in _fit_model
+    beta_, ll_, hessian_ = self._newton_raphson_for_efron_model(
+                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        X,
+        ^^
+    ...<6 lines>...
+        **fit_options,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/fitters/coxph_fitter.py", line 1539, in _newton_raphson_for_efron_model
+    raise exceptions.ConvergenceError(
+    ...<4 lines>...
+    )
+lifelines.exceptions.ConvergenceError: Convergence halted due to matrix inversion problems. Suspicion is high collinearity. Please see the following tips in the lifelines documentation: https://lifelines.readthedocs.io/en/latest/Examples.html#problems-with-convergence-in-the-cox-proportional-hazard-modelA singular matrix detected: slice(s) [0] are singular.

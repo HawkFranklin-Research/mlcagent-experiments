@@ -1,0 +1,120 @@
+[
+  {
+    "dataset": "heart_disease_cleveland_uci",
+    "attempt": "attempt-04",
+    "step_id": "09_validate_score_validation_1ANHKP0W",
+    "event": "validate",
+    "category": "runtime_error:ValueError",
+    "diagnostics": [
+      {
+        "attempt": "1",
+        "stderr_summary": "Execution failed: TypeError; script line 16. inputs() returns a dictionary of Paths; call the helper once, then index the returned dictionary.. Detailed diagnostics remain local because sample-row egress is disabled."
+      },
+      {
+        "attempt": "2",
+        "stderr_summary": "Execution failed: ValueError; script line 54. A string-column pipeline needs the original pandas feature DataFrame, not an array or already-transformed matrix.. Detailed diagnostics remain local because sample-row egress is disabled."
+      },
+      {
+        "attempt": "3",
+        "stderr_summary": "Execution failed: ValueError; script line 44. Detailed diagnostics remain local because sample-row egress is disabled."
+      }
+    ]
+  },
+  {
+    "dataset": "breast_cancer_diagnostic_uci",
+    "attempt": "attempt-03",
+    "step_id": "10_validate_score_validation_HWCVZ29M",
+    "event": "validate",
+    "category": "runtime_error:ValueError",
+    "diagnostics": [
+      {
+        "attempt": "1",
+        "stderr_summary": "Execution failed: ValueError; script line 88. Detailed diagnostics remain local because sample-row egress is disabled."
+      },
+      {
+        "attempt": "2",
+        "stderr_summary": "Execution failed: ValueError; script line 90. Detailed diagnostics remain local because sample-row egress is disabled."
+      }
+    ]
+  },
+  {
+    "dataset": "dry_bean_uci",
+    "attempt": "attempt-02",
+    "step_id": "11_test_score_test_2Q8R2YK7",
+    "event": "test",
+    "category": "runtime_error:ValueError",
+    "diagnostics": [
+      {
+        "attempt": "2",
+        "stderr_summary": "Execution failed: ValueError; script line 50. A string-column pipeline needs the original pandas feature DataFrame, not an array or already-transformed matrix.. Detailed diagnostics remain local because sample-row egress is disabled."
+      },
+      {
+        "attempt": "3",
+        "stderr_summary": "Execution failed: ValueError; script line 77. A complete saved pipeline expects original raw feature columns; do not preprocess or select a second time before prediction.. Detailed diagnostics remain local because sample-row egress is disabled."
+      }
+    ]
+  },
+  {
+    "dataset": "adult_census_uci",
+    "attempt": "attempt-03",
+    "step_id": "09_model_train_alternative_1YP2CS5C",
+    "event": "model",
+    "category": "runtime_error:TypeError",
+    "diagnostics": [
+      {
+        "attempt": "1",
+        "stderr_summary": "Execution failed: TypeError; script line 37; inside mlca_runtime.fit_record. Detailed diagnostics remain local because sample-row egress is disabled."
+      },
+      {
+        "attempt": "2",
+        "stderr_summary": "Execution failed: KeyError; script line 19. Detailed diagnostics remain local because sample-row egress is disabled."
+      },
+      {
+        "attempt": "3",
+        "stderr_summary": "Execution failed: TypeError; script line 39; inside mlca_runtime.fit_record. Detailed diagnostics remain local because sample-row egress is disabled."
+      }
+    ]
+  },
+  {
+    "dataset": "lung_cancer_survival",
+    "attempt": "attempt-04",
+    "step_id": "08_model_train_cox_M2M51NTQ",
+    "event": "model",
+    "category": "runtime_error:KeyError",
+    "diagnostics": [
+      {
+        "attempt": "1",
+        "stderr_summary": "Execution failed: AttributeError; script line 40. Detailed diagnostics remain local because sample-row egress is disabled."
+      },
+      {
+        "attempt": "2",
+        "stderr_summary": "Execution failed: AttributeError; script line 35. Detailed diagnostics remain local because sample-row egress is disabled."
+      },
+      {
+        "attempt": "3",
+        "stderr_summary": "Execution failed: KeyError; script line 39. Detailed diagnostics remain local because sample-row egress is disabled."
+      }
+    ]
+  },
+  {
+    "dataset": "gbsg2_breast_cancer_survival",
+    "attempt": "attempt-03",
+    "step_id": "06_features_select_features_Q0AFETAS",
+    "event": "features",
+    "category": "runtime_error:ConvergenceError",
+    "diagnostics": [
+      {
+        "attempt": "1",
+        "stderr_summary": "No runtime stderr; see local static/response records"
+      },
+      {
+        "attempt": "2",
+        "stderr_summary": "No runtime stderr; see local static/response records"
+      },
+      {
+        "attempt": "3",
+        "stderr_summary": "Execution failed: ConvergenceError; script line 64; inside mlca_runtime.fit_record. Detailed diagnostics remain local because sample-row egress is disabled."
+      }
+    ]
+  }
+]

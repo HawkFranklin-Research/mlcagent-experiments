@@ -1,0 +1,11 @@
+column,dtype,group,type,mean,sd,min,median,max,n_missing,n_levels,top_level_share
+age,int64,overall,numeric,53.052478134110785,10.113359722627267,21.0,53.0,80.0,0,,
+tsize,int64,overall,numeric,29.32944606413994,14.28579312169596,3.0,25.0,120.0,0,,
+pnodes,int64,overall,numeric,5.010204081632653,5.471490990669234,1.0,3.0,51.0,0,,
+progrec,int64,overall,numeric,109.99562682215743,202.1840261923469,0.0,32.5,2380.0,0,,
+estrec,int64,overall,numeric,96.25218658892128,152.97234535281433,0.0,36.0,1144.0,0,,
+time,int64,overall,numeric,1124.4897959183672,642.3232697329929,8.0,1084.0,2659.0,0,,
+cens,int64,overall,numeric,0.4358600583090379,0.49586900274153045,0.0,0.0,1.0,0,,
+horTh,str,overall,categorical,,,,,,0,2.0,0.641399416909621
+menostat,str,overall,categorical,,,,,,0,2.0,0.577259475218659
+tgrade,str,overall,categorical,,,,,,0,3.0,0.6472303206997084

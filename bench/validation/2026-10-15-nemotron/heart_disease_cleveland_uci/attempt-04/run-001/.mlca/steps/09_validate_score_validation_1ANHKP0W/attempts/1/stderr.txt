@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/heart_disease_cleveland_uci/attempt-04/run-001/.mlca/steps/09_validate_score_validation_1ANHKP0W/attempts/1/script.py", line 16, in <module>
+    protocol_json = json.loads(inputs()["_protocol"].read_text())
+                               ~~~~~~^^
+TypeError: '_Inputs' object is not callable

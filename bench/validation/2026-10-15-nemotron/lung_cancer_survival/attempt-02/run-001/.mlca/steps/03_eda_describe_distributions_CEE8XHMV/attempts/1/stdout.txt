@@ -1,0 +1,5 @@
+Loaded data shape: (228, 11)
+Numeric columns: 11
+Categorical columns: 0
+Groups identified: 2
+Saved summary to: distributions.csv

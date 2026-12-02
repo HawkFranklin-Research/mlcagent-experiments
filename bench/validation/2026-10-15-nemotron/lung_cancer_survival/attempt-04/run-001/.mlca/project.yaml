@@ -1,0 +1,20 @@
+project_id: 01M4Y7C47Y10SCBHH7B3CXXP32
+template_id: survival
+template_version: 0.3.0
+template_sha256: 153e289370386809132044e31eda46e7286e140f891a3280e4b7b5849d38f6b5
+config:
+  providers:
+    router:
+      kind: openrouter
+      api_key_env: MLCA_KEYRING_OPENROUTER_KEY
+      request_cost_bound_usd: 0.01
+  roles:
+    navigator:
+      provider: router
+      model: nvidia/nemotron-3-super-120b-a12b:free
+      max_output_tokens: 16384
+    worker:
+      provider: router
+      model: nvidia/nemotron-3-super-120b-a12b:free
+      max_output_tokens: 16384
+  measurement_arm: worker

@@ -1,0 +1,7 @@
+{
+  "type": "development_interruption",
+  "actor": "agent:codex/implementer",
+  "phase": "eda_output_collection",
+  "reason": "Confirmed full-index privacy lookup scan; restarting a fresh development attempt with equivalent indexed SQL",
+  "utc": "2026-10-14T21:50:08.213031+00:00"
+}

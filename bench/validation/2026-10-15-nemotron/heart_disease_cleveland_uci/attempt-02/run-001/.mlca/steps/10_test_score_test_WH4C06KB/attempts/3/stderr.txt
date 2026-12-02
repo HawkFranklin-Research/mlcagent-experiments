@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/heart_disease_cleveland_uci/attempt-02/run-001/.mlca/steps/10_test_score_test_WH4C06KB/attempts/3/script.py", line 66, in <module>
+    raise ValueError("Could not find true label column in validation metrics.")
+ValueError: Could not find true label column in validation metrics.

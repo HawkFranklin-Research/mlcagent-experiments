@@ -1,0 +1,21 @@
+/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/breast_cancer_diagnostic_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/utils/validation.py:2830: UserWarning: X does not have valid feature names, but SelectKBest was fitted with feature names
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/breast_cancer_diagnostic_uci/attempt-03/run-001/.mlca/steps/09_validate_score_validation_AJ526T7X/attempts/2/script.py", line 111, in <module>
+    main()
+    ~~~~^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/breast_cancer_diagnostic_uci/attempt-03/run-001/.mlca/steps/09_validate_score_validation_AJ526T7X/attempts/2/script.py", line 52, in main
+    y_prob = model.predict_proba(X_val_sel)[:, 1]
+             ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/breast_cancer_diagnostic_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/pipeline.py", line 925, in predict_proba
+    Xt = transform.transform(Xt)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/breast_cancer_diagnostic_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/utils/_set_output.py", line 327, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/breast_cancer_diagnostic_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/compose/_column_transformer.py", line 1070, in transform
+    _check_n_features(self, X, reset=False)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/breast_cancer_diagnostic_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/utils/validation.py", line 2926, in _check_n_features
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: X has 20 features, but ColumnTransformer is expecting 30 features as input.

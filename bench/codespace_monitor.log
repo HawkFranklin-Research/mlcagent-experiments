@@ -1,0 +1,2069 @@
+Codespace keepalive started at Sat Oct 17 11:53:11 PM UTC 2026
+--- Sat Oct 17 11:53:20 PM UTC 2026: run_batch active (PIDs: 23544
+23643
+23644
+23645
+24211
+25331) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 49,
+  "known": {
+    "input_tokens": 115767,
+    "output_tokens": 43150,
+    "reasoning_tokens": 30394,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 4,
+    "output_tokens": 4,
+    "cost_usd": 49
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 45,
+    "unavailable": 4
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sat Oct 17 11:56:40 PM UTC 2026: run_batch active (PIDs: 23544
+23643
+23644
+23645
+24211
+28052) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 105,
+  "known": {
+    "input_tokens": 251930,
+    "output_tokens": 179267,
+    "reasoning_tokens": 145019,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 4,
+    "output_tokens": 4,
+    "cost_usd": 105
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 101,
+    "unavailable": 4
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sat Oct 17 11:59:57 PM UTC 2026: run_batch active (PIDs: 23544
+23643
+24211
+29922
+29923
+30537) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 161,
+  "known": {
+    "input_tokens": 425036,
+    "output_tokens": 319453,
+    "reasoning_tokens": 258187,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 4,
+    "output_tokens": 4,
+    "cost_usd": 161
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 157,
+    "unavailable": 4
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:03:12 AM UTC 2026: run_batch active (PIDs: 23544
+29922
+29923
+31045
+32289
+32988) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 211,
+  "known": {
+    "input_tokens": 541519,
+    "output_tokens": 426491,
+    "reasoning_tokens": 347663,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 4,
+    "output_tokens": 4,
+    "cost_usd": 211
+  },
+  "partial": true,
+  "models": {
+    "unavailable": 4,
+    "deepseek-flash": 207
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:06:26 AM UTC 2026: run_batch active (PIDs: 23544
+29922
+29923
+31045
+32289
+35273) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 257,
+  "known": {
+    "input_tokens": 664787,
+    "output_tokens": 579413,
+    "reasoning_tokens": 482414,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 3,
+    "output_tokens": 3,
+    "cost_usd": 257
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 254,
+    "unavailable": 3
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:09:42 AM UTC 2026: run_batch active (PIDs: 23544
+29923
+31045
+32289
+36964
+37497) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 299,
+  "known": {
+    "input_tokens": 796086,
+    "output_tokens": 722163,
+    "reasoning_tokens": 604381,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 299
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 298,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:13:00 AM UTC 2026: run_batch active (PIDs: 23544
+32289
+36964
+38377
+38830
+39706) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 353,
+  "known": {
+    "input_tokens": 929546,
+    "output_tokens": 826067,
+    "reasoning_tokens": 691089,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 353
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 351,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:16:19 AM UTC 2026: run_batch active (PIDs: 23544
+38377
+38830
+40400
+41613
+41909) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 402,
+  "known": {
+    "input_tokens": 1059935,
+    "output_tokens": 910247,
+    "reasoning_tokens": 758176,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 402
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 400,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:19:37 AM UTC 2026: run_batch active (PIDs: 23544
+38377
+38830
+40400
+41613
+43897) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 452,
+  "known": {
+    "input_tokens": 1201078,
+    "output_tokens": 994074,
+    "reasoning_tokens": 824022,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 3,
+    "output_tokens": 3,
+    "cost_usd": 452
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 449,
+    "unavailable": 3
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:22:55 AM UTC 2026: run_batch active (PIDs: 23544
+40400
+41613
+44648
+44700
+45884) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 492,
+  "known": {
+    "input_tokens": 1297889,
+    "output_tokens": 1064187,
+    "reasoning_tokens": 882891,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 492
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 490,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:26:12 AM UTC 2026: run_batch active (PIDs: 23544
+40400
+44648
+44700
+47032
+47964) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 532,
+  "known": {
+    "input_tokens": 1394985,
+    "output_tokens": 1155846,
+    "reasoning_tokens": 958965,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 3,
+    "output_tokens": 3,
+    "cost_usd": 532
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 529,
+    "unavailable": 3
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:29:28 AM UTC 2026: run_batch active (PIDs: 23544
+40400
+44648
+44700
+47032
+50011) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 568,
+  "known": {
+    "input_tokens": 1499661,
+    "output_tokens": 1274677,
+    "reasoning_tokens": 1060648,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 3,
+    "output_tokens": 3,
+    "cost_usd": 568
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 565,
+    "unavailable": 3
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:32:41 AM UTC 2026: run_batch active (PIDs: 23544
+40400
+44648
+47032
+50339
+51997) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 607,
+  "known": {
+    "input_tokens": 1600315,
+    "output_tokens": 1379137,
+    "reasoning_tokens": 1146759,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 607
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 605,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:35:59 AM UTC 2026: run_batch active (PIDs: 23544
+40400
+50339
+53114
+53333
+53970) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 648,
+  "known": {
+    "input_tokens": 1703424,
+    "output_tokens": 1458547,
+    "reasoning_tokens": 1211978,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 3,
+    "output_tokens": 3,
+    "cost_usd": 648
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 645,
+    "unavailable": 3
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:39:28 AM UTC 2026: run_batch active (PIDs: 23544
+40400
+53114
+55496
+55844
+56067) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 690,
+  "known": {
+    "input_tokens": 1817370,
+    "output_tokens": 1552725,
+    "reasoning_tokens": 1288247,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 690
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 689,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:42:55 AM UTC 2026: run_batch active (PIDs: 23544
+40400
+53114
+55496
+55844
+58162) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 742,
+  "known": {
+    "input_tokens": 1947037,
+    "output_tokens": 1662608,
+    "reasoning_tokens": 1378872,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 3,
+    "output_tokens": 3,
+    "cost_usd": 742
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 739,
+    "unavailable": 3
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:46:13 AM UTC 2026: run_batch active (PIDs: 55496
+55844
+60097) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 767,
+  "known": {
+    "input_tokens": 2070073,
+    "output_tokens": 1718056,
+    "reasoning_tokens": 1424513,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 767
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 766,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:49:30 AM UTC 2026: run_batch active (PIDs: 55496
+60910) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 767,
+  "known": {
+    "input_tokens": 2070073,
+    "output_tokens": 1718056,
+    "reasoning_tokens": 1424513,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 767
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 766,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:52:44 AM UTC 2026: run_batch active (PIDs: 61679) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 767,
+  "known": {
+    "input_tokens": 2070073,
+    "output_tokens": 1718056,
+    "reasoning_tokens": 1424513,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 767
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 766,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:56:01 AM UTC 2026: run_batch active (PIDs: 63173) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 767,
+  "known": {
+    "input_tokens": 2070073,
+    "output_tokens": 1718056,
+    "reasoning_tokens": 1424513,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 767
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 766,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 12:59:18 AM UTC 2026: run_batch active (PIDs: 64291) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 767,
+  "known": {
+    "input_tokens": 2070073,
+    "output_tokens": 1718056,
+    "reasoning_tokens": 1424513,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 767
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 766,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 01:02:34 AM UTC 2026: run_batch active (PIDs: 65762
+65890
+65891
+65892
+65936
+66443) ---
+error getting ssh server details: error connecting to internal server: context deadline exceeded
+--- Sun Oct 18 01:05:55 AM UTC 2026: run_batch active (PIDs: 65762
+65890
+65891
+65892
+65936
+68731) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 833,
+  "known": {
+    "input_tokens": 2219684,
+    "output_tokens": 1891641,
+    "reasoning_tokens": 1571877,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 3,
+    "output_tokens": 3,
+    "cost_usd": 833
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 830,
+    "unavailable": 3
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+Codespace keepalive started at Sun Oct 18 09:44:02 PM UTC 2026
+--- Sun Oct 18 09:44:09 PM UTC 2026: run_batch active (PIDs: 3562
+3619
+3620
+4277) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1129,
+  "known": {
+    "input_tokens": 3053983,
+    "output_tokens": 2612536,
+    "reasoning_tokens": 2178740,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 1129
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1127,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 09:47:23 PM UTC 2026: run_batch active (PIDs: 3562
+3619
+3620
+7380) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1154,
+  "known": {
+    "input_tokens": 3111734,
+    "output_tokens": 2690084,
+    "reasoning_tokens": 2247825,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 1154
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1152,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 09:50:34 PM UTC 2026: run_batch active (PIDs: 3562
+3619
+3620
+9928) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1180,
+  "known": {
+    "input_tokens": 3187171,
+    "output_tokens": 2756130,
+    "reasoning_tokens": 2303274,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 1180
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1178,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 09:53:45 PM UTC 2026: run_batch active (PIDs: 3562
+11261
+11885
+12346) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1218,
+  "known": {
+    "input_tokens": 3289227,
+    "output_tokens": 2831765,
+    "reasoning_tokens": 2362269,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 1218
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1216,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 09:56:58 PM UTC 2026: run_batch active (PIDs: 3562
+11261
+11885
+14857) ---
+
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1245,
+  "known": {
+    "input_tokens": 3362017,
+    "output_tokens": 2911403,
+    "reasoning_tokens": 2429854,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 1245
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1245
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:00:10 PM UTC 2026: run_batch active (PIDs: 3562
+16518
+17104
+17202) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1279,
+  "known": {
+    "input_tokens": 3447216,
+    "output_tokens": 2977957,
+    "reasoning_tokens": 2484533,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 1279
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1277,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:03:22 PM UTC 2026: run_batch active (PIDs: 3562
+16518
+17104
+19804) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1311,
+  "known": {
+    "input_tokens": 3522434,
+    "output_tokens": 3046692,
+    "reasoning_tokens": 2542229,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 1311
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1309,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:06:34 PM UTC 2026: run_batch active (PIDs: 3562
+16518
+17104
+22581) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1340,
+  "known": {
+    "input_tokens": 3614389,
+    "output_tokens": 3129077,
+    "reasoning_tokens": 2612565,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 1340
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1338,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:09:50 PM UTC 2026: run_batch active (PIDs: 3562
+23281
+23376
+25409) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1373,
+  "known": {
+    "input_tokens": 3693217,
+    "output_tokens": 3176544,
+    "reasoning_tokens": 2647689,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 1373
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1371,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:13:06 PM UTC 2026: run_batch active (PIDs: 3562
+23281
+23376
+28426) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1392,
+  "known": {
+    "input_tokens": 3745118,
+    "output_tokens": 3255329,
+    "reasoning_tokens": 2718338,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 1392
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1390,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:16:23 PM UTC 2026: run_batch active (PIDs: 3562
+23376
+31052
+31159) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1423,
+  "known": {
+    "input_tokens": 3849973,
+    "output_tokens": 3332799,
+    "reasoning_tokens": 2780077,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1423
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1422,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:19:40 PM UTC 2026: run_batch active (PIDs: 3562
+23376
+31052
+33781) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1441,
+  "known": {
+    "input_tokens": 3896931,
+    "output_tokens": 3399222,
+    "reasoning_tokens": 2837889,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 1441
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1439,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:22:58 PM UTC 2026: run_batch active (PIDs: 3562
+34794
+35519
+36546) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1466,
+  "known": {
+    "input_tokens": 3959008,
+    "output_tokens": 3463190,
+    "reasoning_tokens": 2893930,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 1466
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1464,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:26:15 PM UTC 2026: run_batch active (PIDs: 3562
+34794
+35519
+39235) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1493,
+  "known": {
+    "input_tokens": 4024384,
+    "output_tokens": 3536861,
+    "reasoning_tokens": 2956796,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 1493
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1491,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:29:32 PM UTC 2026: run_batch active (PIDs: 3562
+34794
+35519
+41758) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1512,
+  "known": {
+    "input_tokens": 4085672,
+    "output_tokens": 3605027,
+    "reasoning_tokens": 3013943,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1512
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1511,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:32:48 PM UTC 2026: run_batch active (PIDs: 3562
+42241
+42476
+44276) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1534,
+  "known": {
+    "input_tokens": 4145320,
+    "output_tokens": 3645355,
+    "reasoning_tokens": 3047853,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1534
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1533,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:36:05 PM UTC 2026: run_batch active (PIDs: 3562
+42241
+42476
+46816) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1548,
+  "known": {
+    "input_tokens": 4184420,
+    "output_tokens": 3675968,
+    "reasoning_tokens": 3073353,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1548
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1547,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:39:22 PM UTC 2026: run_batch active (PIDs: 3562
+42476
+48347
+49150) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1562,
+  "known": {
+    "input_tokens": 4219611,
+    "output_tokens": 3699802,
+    "reasoning_tokens": 3092247,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1562
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1561,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:42:38 PM UTC 2026: run_batch active (PIDs: 3562
+42476
+48347
+51632) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1573,
+  "known": {
+    "input_tokens": 4244406,
+    "output_tokens": 3736817,
+    "reasoning_tokens": 3124073,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1573
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1572,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:45:56 PM UTC 2026: run_batch active (PIDs: 3562
+42476
+48347
+54224) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1596,
+  "known": {
+    "input_tokens": 4308775,
+    "output_tokens": 3790727,
+    "reasoning_tokens": 3168126,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 1596
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1594,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:49:12 PM UTC 2026: run_batch active (PIDs: 3562
+42476
+55680
+56616) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1613,
+  "known": {
+    "input_tokens": 4355292,
+    "output_tokens": 3833622,
+    "reasoning_tokens": 3204280,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1613
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1612,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:52:29 PM UTC 2026: run_batch active (PIDs: 3562
+42476
+55680
+59033) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1625,
+  "known": {
+    "input_tokens": 4384957,
+    "output_tokens": 3867416,
+    "reasoning_tokens": 3233404,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1625
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1624,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:55:46 PM UTC 2026: run_batch active (PIDs: 3562
+42476
+55680
+61445) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1639,
+  "known": {
+    "input_tokens": 4426199,
+    "output_tokens": 3903028,
+    "reasoning_tokens": 3263340,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1639
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1638,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 10:59:04 PM UTC 2026: run_batch active (PIDs: 3562
+42476
+62490
+63794) ---
+
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1653,
+  "known": {
+    "input_tokens": 4463934,
+    "output_tokens": 3936466,
+    "reasoning_tokens": 3290146,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cost_usd": 1653
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1653
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:02:22 PM UTC 2026: run_batch active (PIDs: 3562
+42476
+62490
+66320) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1672,
+  "known": {
+    "input_tokens": 4506458,
+    "output_tokens": 4004784,
+    "reasoning_tokens": 3350720,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1672
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1671,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:05:40 PM UTC 2026: run_batch active (PIDs: 3562
+42476
+62490
+68836) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1689,
+  "known": {
+    "input_tokens": 4562415,
+    "output_tokens": 4048520,
+    "reasoning_tokens": 3386126,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1689
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1688,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:08:57 PM UTC 2026: run_batch active (PIDs: 3562
+42476
+69604
+71360) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1714,
+  "known": {
+    "input_tokens": 4620029,
+    "output_tokens": 4092676,
+    "reasoning_tokens": 3421008,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1714
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1713,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:12:23 PM UTC 2026: run_batch active (PIDs: 3562
+42476
+69604
+73952) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1733,
+  "known": {
+    "input_tokens": 4675927,
+    "output_tokens": 4147147,
+    "reasoning_tokens": 3467759,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1733
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1732,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:15:46 PM UTC 2026: run_batch active (PIDs: 3562
+42476
+75022
+76557) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1759,
+  "known": {
+    "input_tokens": 4740125,
+    "output_tokens": 4199322,
+    "reasoning_tokens": 3508658,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1759
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1758,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:19:06 PM UTC 2026: run_batch active (PIDs: 3562
+42476
+75022
+79113) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1767,
+  "known": {
+    "input_tokens": 4764399,
+    "output_tokens": 4242389,
+    "reasoning_tokens": 3547898,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1767
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1766,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:22:30 PM UTC 2026: run_batch active (PIDs: 3562
+42476
+75022
+81727) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1780,
+  "known": {
+    "input_tokens": 4807852,
+    "output_tokens": 4293930,
+    "reasoning_tokens": 3591826,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1780
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1779,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:25:49 PM UTC 2026: run_batch active (PIDs: 3562
+42476
+82434
+84244) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1796,
+  "known": {
+    "input_tokens": 4843647,
+    "output_tokens": 4316229,
+    "reasoning_tokens": 3608621,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1796
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1795,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:29:09 PM UTC 2026: run_batch active (PIDs: 3562
+42476
+82434
+86653) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1806,
+  "known": {
+    "input_tokens": 4875006,
+    "output_tokens": 4378100,
+    "reasoning_tokens": 3664976,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1806
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1805,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:32:31 PM UTC 2026: run_batch active (PIDs: 3562
+82434
+88411
+89170) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1821,
+  "known": {
+    "input_tokens": 4928482,
+    "output_tokens": 4408235,
+    "reasoning_tokens": 3689827,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1821
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1820,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:35:47 PM UTC 2026: run_batch active (PIDs: 3562
+88411
+90336
+91595) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1841,
+  "known": {
+    "input_tokens": 4977966,
+    "output_tokens": 4448346,
+    "reasoning_tokens": 3723700,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1841
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1840,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:39:05 PM UTC 2026: run_batch active (PIDs: 3562
+88411
+90336
+93794) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1847,
+  "known": {
+    "input_tokens": 4995637,
+    "output_tokens": 4475807,
+    "reasoning_tokens": 3747985,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1847
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1846,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:42:23 PM UTC 2026: run_batch active (PIDs: 3562
+88411
+94157
+96112) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1861,
+  "known": {
+    "input_tokens": 5031330,
+    "output_tokens": 4515944,
+    "reasoning_tokens": 3784848,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1861
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1860,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:45:40 PM UTC 2026: run_batch active (PIDs: 3562
+88411
+97861
+98499) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1881,
+  "known": {
+    "input_tokens": 5079444,
+    "output_tokens": 4559258,
+    "reasoning_tokens": 3822766,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 1881
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1879,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:49:00 PM UTC 2026: run_batch active (PIDs: 3562
+88411
+97861
+101073) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1892,
+  "known": {
+    "input_tokens": 5107643,
+    "output_tokens": 4600391,
+    "reasoning_tokens": 3859171,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1892
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1891,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:52:19 PM UTC 2026: run_batch active (PIDs: 3562
+88411
+97861
+103414) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1899,
+  "known": {
+    "input_tokens": 5132222,
+    "output_tokens": 4642463,
+    "reasoning_tokens": 3897516,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1899
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1898,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:55:40 PM UTC 2026: run_batch active (PIDs: 3562
+88411
+104105
+105735) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1915,
+  "known": {
+    "input_tokens": 5171543,
+    "output_tokens": 4683451,
+    "reasoning_tokens": 3932031,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1915
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1914,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Sun Oct 18 11:59:03 PM UTC 2026: run_batch active (PIDs: 3562
+88411
+104105
+107988) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1933,
+  "known": {
+    "input_tokens": 5222565,
+    "output_tokens": 4720694,
+    "reasoning_tokens": 3962999,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1933
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1932,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Mon Oct 19 12:02:30 AM UTC 2026: run_batch active (PIDs: 3562
+88411
+108615
+110457) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1955,
+  "known": {
+    "input_tokens": 5271788,
+    "output_tokens": 4777604,
+    "reasoning_tokens": 4012144,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 1955
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1953,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Mon Oct 19 12:05:51 AM UTC 2026: run_batch active (PIDs: 3562
+88411
+108615
+113064) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1966,
+  "known": {
+    "input_tokens": 5301818,
+    "output_tokens": 4815418,
+    "reasoning_tokens": 4045402,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1966
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1965,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Mon Oct 19 12:09:13 AM UTC 2026: run_batch active (PIDs: 3562
+108615
+114949
+115367) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 1980,
+  "known": {
+    "input_tokens": 5351404,
+    "output_tokens": 4884455,
+    "reasoning_tokens": 4108508,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 1980
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 1979,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+No run_batch process running at Mon Oct 19 12:12:41 AM UTC 2026. Batch completed or stopped.
+error getting ssh server details: error connecting to internal server: context deadline exceeded
+Codespace keepalive started at Mon Oct 19 12:14:25 AM UTC 2026
+--- Mon Oct 19 12:14:39 AM UTC 2026: run_batch active (PIDs: 3562
+114949
+115633
+118971) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 2011,
+  "known": {
+    "input_tokens": 5429297,
+    "output_tokens": 4933338,
+    "reasoning_tokens": 4148223,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 1,
+    "output_tokens": 1,
+    "cost_usd": 2011
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 2010,
+    "unavailable": 1
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Mon Oct 19 12:18:00 AM UTC 2026: run_batch active (PIDs: 3562
+120334
+120335
+121472) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 2049,
+  "known": {
+    "input_tokens": 5516903,
+    "output_tokens": 4978791,
+    "reasoning_tokens": 4182197,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 2049
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 2047,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Mon Oct 19 12:21:24 AM UTC 2026: run_batch active (PIDs: 3562
+120334
+120335
+124158) ---
+## Running accounting since batch-01
+
+```json
+{
+  "requests": 2074,
+  "known": {
+    "input_tokens": 5582602,
+    "output_tokens": 5062084,
+    "reasoning_tokens": 4254914,
+    "cost_usd": null
+  },
+  "unknown": {
+    "input_tokens": 2,
+    "output_tokens": 2,
+    "cost_usd": 2074
+  },
+  "partial": true,
+  "models": {
+    "deepseek-flash": 2072,
+    "unavailable": 2
+  }
+}
+```
+
+Known totals are partial when unknown request counts are nonzero. Reasoning tokens are not added to completion tokens. All failed and interrupted attempts are retained. Individual model distributions and step IDs are in batch.json. Scorer outputs are external evidence, not agent work.
+--- Mon Oct 19 12:24:47 AM UTC 2026: run_batch active (PIDs: 3562
+126113
+126405
+126561) ---
+error getting ssh server details: error connecting to internal server: context deadline exceeded

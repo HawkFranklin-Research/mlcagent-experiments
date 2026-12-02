@@ -1,0 +1,3 @@
+Train samples: 181
+Features after preprocessing: 14
+Selected k (mutual information): 14

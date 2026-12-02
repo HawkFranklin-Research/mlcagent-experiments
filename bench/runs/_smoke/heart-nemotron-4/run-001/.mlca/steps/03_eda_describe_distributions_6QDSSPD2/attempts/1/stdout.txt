@@ -1,0 +1,5 @@
+Rows: 303, Cols: 15
+Numeric cols: 14
+Categorical cols: 0
+Target classes: 2
+EDA summary saved.

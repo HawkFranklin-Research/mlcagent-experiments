@@ -1,0 +1,2 @@
+Training features shape: (411, 8)
+Validation transformed shape: (137, 12)

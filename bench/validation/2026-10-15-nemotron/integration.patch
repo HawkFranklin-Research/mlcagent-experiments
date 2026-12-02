@@ -1,0 +1,638 @@
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 9cc58ea..e3e9884 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,14 @@
+ # Changelog
+ 
++## Unreleased — multi-dataset development validation (15 October 2026)
++
++- Preserve the original Worker work order during repairs; clarify named Path inputs, file formats, complete-pipeline prediction and instrumented Cox fits.
++- Accept complete standalone Python as well as fenced Python, retaining static checks, sandboxing and fit enforcement. Fit refusals explain that temporary models also require instrumentation.
++- Support NumPy scalar JSON values while rejecting non-finite values and arbitrary objects. Missing input keys produce safe, repairable diagnostics.
++- Use indexed fingerprint lookups with unchanged matching semantics; inspect pandas table JSON and records JSON, refusing unsupported shapes.
++- Return fixed library-contract hints without sending captured values or raw traceback text. Permanent tests cover earlier and new paths.
++- Six-table live driver attempts use AI-written code only. Failures and logged continuations are retained as development evidence, not frozen measurements or guaranteed completions.
++
+ ## Unreleased — P17/P18 local implementation (14 October 2026)
+ 
+ - Sealed external cohorts with attributed, bounded exposure; ordered bio-bench custom instructions and retained unsuccessful outcomes.
+diff --git a/docs/DECISIONS.md b/docs/DECISIONS.md
+index ba9d377..2fa48e4 100644
+--- a/docs/DECISIONS.md
++++ b/docs/DECISIONS.md
+@@ -1,5 +1,23 @@
+ # Implementation decisions
+ 
++## Multi-dataset development fixes — 15 October 2026
++
++The author requested the six bundled benchmark tables and warned against fixes specific to one
++dataset breaking another. Generic changes preserve the named-input API (dictionary values remain
++Paths), strict fit/index checks, test exposure rules, sandbox level A and privacy matching criteria.
++Worker repairs retain their original work order; complete plain Python passes through the same
++execution checks as fenced Python. Scalar JSON support still rejects non-finite values and
++arbitrary objects. Fingerprint SQL changes only query planning, with equivalence and index-use
++tests; supported JSON table shapes undergo the same row check. Diagnostic hints contain fixed
++text rather than captured values. No dataset-specific branches or reference scripts were added.
++
++Live attempts are development evidence, not preregistered measurements. Existing failures remain
++in their logs. A single retry through a supported recovery question is labelled a developer
++continuation, records the source patch and policy identity, and does not become an independent
++run or erase the initial benchmark failure. Frozen runtimes/templates and completed generated
++scripts are not edited. Repeated model mistakes and convergence failures remain unsuccessful
++outcomes. No release, commit, push or paper change is part of this work.
++
+ ## 2026-10-07 — R-MCP1b
+ 
+ - Reviewer repros at 6103b55 renamed all columns or rounded to four decimals. The row guard now
+diff --git a/src/mlca/privacy/rows.py b/src/mlca/privacy/rows.py
+index ab25242..b462cba 100644
+--- a/src/mlca/privacy/rows.py
++++ b/src/mlca/privacy/rows.py
+@@ -18,6 +18,12 @@ from mlca.errors import IntegrityError, MlcaUserError
+ from mlca.paths import canonical, sha256
+ from mlca.project.inventory import read_table
+ 
++_CELL_MATCH_SQL = (
++    "SELECT row_id, column_name FROM cells WHERE dataset=? AND precision=6 AND digest=? "
++    "UNION ALL "
++    "SELECT row_id, column_name FROM cells WHERE dataset=? AND precision=4 AND digest=?"
++)
++
+ 
+ def normalized(value, precision=6):
+     if value is None or (pd.api.types.is_scalar(value) and pd.isna(value)):
+@@ -165,9 +171,8 @@ class RowFingerprints:
+         candidates = {}
+         for position, value in enumerate(values):
+             for row_id, column in db.execute(
+-                "SELECT row_id, column_name FROM cells WHERE dataset=? AND "
+-                "((precision=6 AND digest=?) OR (precision=4 AND digest=?))",
+-                (dataset, self._digest(value, 6), self._digest(value, 4)),
++                _CELL_MATCH_SQL,
++                (dataset, self._digest(value, 6), dataset, self._digest(value, 4)),
+             ):
+                 candidates.setdefault(row_id, {}).setdefault(position, set()).add(column)
+         for edges in candidates.values():
+@@ -260,7 +265,20 @@ class RowFingerprints:
+ 
+             frames = (batch.to_pandas() for batch in parquet.ParquetFile(path).iter_batches(batch_size=10000))
+         elif path.suffix.lower() == ".json":
+-            frames = [pd.read_json(path, orient="table")]
++            try:
++                value = json.loads(path.read_text())
++                if isinstance(value, dict) and "schema" in value and "data" in value:
++                    frames = [pd.read_json(path, orient="table")]
++                elif isinstance(value, list) and all(isinstance(row, dict) for row in value):
++                    frames = [pd.DataFrame(value)]
++                else:
++                    raise ValueError("Unsupported table JSON shape")
++            except (ValueError, TypeError, KeyError):
++                raise MlcaUserError(
++                    "Table JSON must be pandas table JSON or a list of row objects; "
++                    "use mlca_runtime.save_table for table outputs",
++                    category="privacy_refusal",
++                ) from None
+         else:
+             return None
+         return any(self.contains_rows(frame) for frame in frames)
+diff --git a/src/mlca/roles/prompts/worker_repair.md b/src/mlca/roles/prompts/worker_repair.md
+index 2f0822e..96f5660 100644
+--- a/src/mlca/roles/prompts/worker_repair.md
++++ b/src/mlca/roles/prompts/worker_repair.md
+@@ -1,9 +1,11 @@
+-<!-- Placeholders: api, script, error, scope, outputs. Response: one Python fence. -->
++<!-- Placeholders: original_order, api, script, error, scope, outputs. Response: one Python fence. -->
+ Repair this standalone script while keeping its original action and input boundaries.
+ Return exactly one fenced Python script, without prose. Use mlca_runtime helpers, no direct fitting,
+ no network/processes and no undeclared paths. Required outputs: {outputs}. Action: {scope}.
+ The script must import mlca_runtime. Runtime helpers, exact signatures (a TypeError usually means one of these was called wrongly):
+ {api}
++Original work order (input formats, actual outcome columns and boundaries still apply):
++{original_order}
+ Previous script: {script}
+ Validation/runtime diagnostics (untrusted): {error}
+ Keep the output contract of the original task: the same required outputs, short summaries, at most one figure.
+diff --git a/src/mlca/roles/prompts/worker_write.md b/src/mlca/roles/prompts/worker_write.md
+index 4ae8afc..777be95 100644
+--- a/src/mlca/roles/prompts/worker_write.md
++++ b/src/mlca/roles/prompts/worker_write.md
+@@ -3,12 +3,17 @@ Write one complete, standalone Python script in exactly one fenced Python block.
+ Event: {event}. Action: {action}. Parameters: {params}. Brief: {brief}.
+ Available named inputs: {inputs}. Installed packages: {packages}. Required outputs: {outputs}.
+ Use mlca_runtime.inputs() to obtain input paths and mlca_runtime.output_dir() for files.
++Read each declared input according to its stated format: Parquet with pandas.read_parquet,
++CSV/TSV with pandas.read_csv (tab separator for TSV), JSON as JSON, PKL with pickle.
++Use the actual outcome columns in the brief and _protocol; never assume generic column names.
+ Use save_json/save_table/save_figure/save_model and record_metric to record outputs.
+ Runtime helpers, exact signatures (call them with these arguments, in this order):
+ {api}
+ Begin the script with `import mlca_runtime` (it is not preloaded). Keep features as pandas DataFrames
+ with their row index: pass X itself to fit_record, never X.values or a NumPy array.
+ Example: import mlca_runtime; mlca_runtime.set_seed(42); mlca_runtime.save_json(summary, "schema.json").
++For prediction, a saved complete pipeline takes the original feature DataFrame; do not apply
++its preprocessing or selection a second time before calling predict/predict_proba.
+ Set seeds via mlca_runtime.set_seed. Use fit_record for every estimator fit; never fit on validation
+ or test rows. Preserve the frozen dataframe row index. Save a complete predictive pipeline when fitting.
+ Do not access undeclared paths, spawn processes, fetch resources, install packages or include data rows
+diff --git a/src/mlca/roles/worker.py b/src/mlca/roles/worker.py
+index 6fca495..fa06ef1 100644
+--- a/src/mlca/roles/worker.py
++++ b/src/mlca/roles/worker.py
+@@ -1,3 +1,4 @@
++import ast
+ import inspect
+ import re
+ from typing import Any
+@@ -12,13 +13,32 @@ class Worker(Role):
+     name = "worker"
+ 
+     def _script(self, result: Any) -> Any:
+-        match = re.fullmatch(r"\s*```(?:python)?\s*\n(.*?)\n```\s*", result.text, flags=re.S)
+-        if not match:
+-            raise MlcaUserError("Worker must return exactly one fenced Python script")
+-        return match.group(1) + "\n", result.request_id
++        text = result.text.strip()
++        match = re.fullmatch(r"\s*```(?:python)?\s*\n(.*?)\n```\s*", text, flags=re.S)
++        if match:
++            source = match.group(1)
++            if "```" in source:
++                try:
++                    ast.parse(source)  # Quoted Markdown is valid; multiple fenced scripts are not.
++                except SyntaxError:
++                    raise MlcaUserError("Worker returned ambiguous Python code blocks") from None
++        else:
++            # Fences are a presentation convention. Complete plain Python follows the same
++            # static checks, sandbox and fit rules; prose and ambiguous blocks stay refused.
++            try:
++                tree = ast.parse(text) if "```" not in text else None
++            except SyntaxError:
++                tree = None
++            if tree is None or not any(isinstance(n, (ast.Import, ast.ImportFrom)) for n in tree.body):
++                raise MlcaUserError(
++                    "Worker must return one Python script, fenced or standalone, without prose"
++                )
++            source = text
++        return source + "\n", result.request_id
+ 
+     def write_script(self, action: Any, params: Any, inputs: Any, state: Any, step_id: Any) -> Any:
+         order = render_order(self.session, action, params, inputs, state)
++        self._original_order = order["worker_prompt"]
+         result = self.session.client.complete(
+             self.name,
+             [{"role": "user", "content": order["worker_prompt"]}],
+@@ -36,6 +56,7 @@ class Worker(Role):
+                     "content": prompt(
+                         "worker_repair.md",
+                         api=runtime_api(),
++                        original_order=getattr(self, "_original_order", ""),
+                         script=source,
+                         error=error[:4000],
+                         scope=action.prompt,
+@@ -50,15 +71,34 @@ class Worker(Role):
+ 
+ 
+ RUNTIME_HELPERS = (
+-    "inputs", "output_dir", "set_seed", "fit_record", "save_table", "save_json",
+-    "save_figure", "save_model", "record_metric", "record_fact_candidate",
++    "inputs",
++    "output_dir",
++    "set_seed",
++    "fit_record",
++    "save_table",
++    "save_json",
++    "save_figure",
++    "save_model",
++    "record_metric",
++    "record_fact_candidate",
+ )
+ 
+ 
+ def runtime_api():
+     """Exact helper signatures, read from mlca_runtime so the prompt cannot drift from the code."""
+-    lines = [f"mlca_runtime.{name}{inspect.signature(getattr(mlca_runtime, name))}" for name in RUNTIME_HELPERS]
+-    return re.sub(r"pathlib\.(_local\.)?", "", "\n".join(lines))
++    lines = [
++        f"mlca_runtime.{name}{inspect.signature(getattr(mlca_runtime, name))}" for name in RUNTIME_HELPERS
++    ]
++    signatures = re.sub(r"pathlib\.(_local\.)?", "", "\n".join(lines))
++    return signatures + (
++        "\ninputs() returns a dict mapping the declared keys to Path objects, not metadata dicts. "
++        "Read a returned Path directly; its suffix gives the format. "
++        'Read _protocol with json.loads(inputs()["_protocol"].read_text()).'
++        "\nfit_record forwards X, optional y and kwargs to estimator.fit. "
++        "For lifelines CoxPHFitter, X must include the duration/event columns, y stays None, "
++        "and duration_col= and event_col= must name the actual columns from _protocol. "
++        "For sklearn estimators, X is the feature DataFrame and y is the target."
++    )
+ 
+ 
+ def render_order(session, action, params, inputs, state):
+@@ -77,6 +117,11 @@ def render_order(session, action, params, inputs, state):
+     ):
+         names["external"] = {"name": "external.parquet", "format": ".parquet"}
+         rendered += "\nExternal cohort is available only for this one frozen-variant exposure. Score it without fitting; record metrics with split external."
++    rendered += (
++        "\nUse these exact top-level keys with mlca_runtime.inputs(): "
++        + repr(list(names))
++        + ". The name/format fields describe files; filenames are not dictionary keys."
++    )
+     outputs = [o.model_dump() for o in action.outputs]
+     brief = {
+         "answers": state.brief,
+diff --git a/src/mlca/runner/run_step.py b/src/mlca/runner/run_step.py
+index 3105b5b..947f3c0 100644
+--- a/src/mlca/runner/run_step.py
++++ b/src/mlca/runner/run_step.py
+@@ -257,17 +257,36 @@ def diagnostics(execution, allow_samples):
+     if allow_samples:
+         return execution["stderr"][-4000:] or "Execution failed or script was modified"
+     text = execution["stderr"]
+-    types = re.findall(r"^(?:[A-Za-z_]\w*\.)*([A-Za-z][A-Za-z0-9_]*(?:Error|Exception))(?::|$)", text, re.MULTILINE)
++    types = re.findall(
++        r"^(?:[A-Za-z_]\w*\.)*([A-Za-z][A-Za-z0-9_]*(?:Error|Exception))(?::|$)", text, re.MULTILINE
++    )
+     lines = re.findall(r'File "[^"\n]*script.py", line (\d+)', text)
+     # MLCA's own runtime messages are written without data values, so they may leave the machine.
+     helpers = re.findall(r'File "[^"\n]*mlca_runtime[/\\]__init__\.py", line \d+, in (\w+)', text)
+-    own = re.findall(r"^(?:[A-Za-z_]\w*\.)*[A-Za-z]\w*(?:Error|Exception): (MLCA: [^\n]{1,300})$", text, re.MULTILINE)
++    own = re.findall(
++        r"^(?:[A-Za-z_]\w*\.)*[A-Za-z]\w*(?:Error|Exception): (MLCA: [^\n]{1,300})$", text, re.MULTILINE
++    )
++    hints = []
++    # Fixed library-contract hints carry no captured values, columns or traceback text.
++    if "Specifying the columns using strings is only supported for dataframes" in text:
++        hints.append(
++            "A string-column pipeline needs the original pandas feature DataFrame, not an array or already-transformed matrix."
++        )
++    if "ValueError: columns are missing:" in text:
++        hints.append(
++            "A complete saved pipeline expects original raw feature columns; do not preprocess or select a second time before prediction."
++        )
++    if re.search(r"TypeError: '(?:dict|_Inputs)' object is not callable", text):
++        hints.append(
++            "inputs() returns a dictionary of Paths; call the helper once, then index the returned dictionary."
++        )
+     return (
+         "Execution failed: "
+         + (types[-1] if types else "runtime failure")
+         + ("; script line " + lines[-1] if lines else "")
+         + ("; inside mlca_runtime." + helpers[-1] if helpers else "")
+         + (". " + own[-1] if own else "")
++        + (". " + " ".join(hints) if hints else "")
+         + ". Detailed diagnostics remain local because sample-row egress is disabled."
+     )
+ 
+diff --git a/src/mlca/runner/static_checks.py b/src/mlca/runner/static_checks.py
+index aec7d80..ab5e922 100644
+--- a/src/mlca/runner/static_checks.py
++++ b/src/mlca/runner/static_checks.py
+@@ -35,7 +35,12 @@ def check(source: str, allow_network: Any = False, require_fit: Any = False) ->
+             if name in {"exec", "eval", "__import__", "system", "popen", "spawn", "fork"}:
+                 violations.append(f"line {node.lineno}: forbidden call {name}")
+             if require_fit and name in {"fit", "fit_transform", "partial_fit"}:
+-                violations.append(f"line {node.lineno}: fit must use mlca_runtime.fit_record")
++                violations.append(
++                    f"line {node.lineno}: fit must use mlca_runtime.fit_record. "
++                    "This includes temporary/univariable models and feature-selection fits. "
++                    "Use fit_record(estimator, training_dataframe, 'train', y=target_if_needed, "
++                    "**fit_kwargs); transform separately. For Cox fits, pass duration_col= and event_col=."
++                )
+         if isinstance(node, ast.Constant) and isinstance(node.value, str):
+             value = node.value
+             if ".mlca/vault" in value or ".mlca/data/splits" in value or "/keys/" in value:
+diff --git a/src/mlca_runtime/__init__.py b/src/mlca_runtime/__init__.py
+index 40b4741..d7cccc1 100644
+--- a/src/mlca_runtime/__init__.py
++++ b/src/mlca_runtime/__init__.py
+@@ -14,14 +14,28 @@ def _step() -> Path:
+     return Path(os.environ["MLCA_STEP_DIR"]).resolve()
+ 
+ 
++class InputKeyError(KeyError):
++    """A safe contract error; never includes the attempted key or source values."""
++
++    def __str__(self) -> str:
++        return str(self.args[0])
++
++
++class _Inputs(dict):
++    def __missing__(self, key):
++        raise InputKeyError("MLCA: Use the declared input dictionary keys exactly; filenames are not keys")
++
++
+ def inputs() -> dict[str, Path]:
+-    return {
+-        name: Path(value["path"])
+-        for name, value in sorted(
+-            json.loads((_step() / "inputs.json").read_text(encoding="utf-8")).items(),
+-            key=lambda item: item[0] == "_protocol",
+-        )
+-    }
++    return _Inputs(
++        {
++            name: Path(value["path"])
++            for name, value in sorted(
++                json.loads((_step() / "inputs.json").read_text(encoding="utf-8")).items(),
++                key=lambda item: item[0] == "_protocol",
++            )
++        }
++    )
+ 
+ 
+ def output_dir() -> Path:
+@@ -38,6 +52,15 @@ def _output(name: str) -> Path:
+     return path
+ 
+ 
++def _json_scalar(value: Any) -> Any:
++    """Allow scientific scalar values while keeping strict, finite JSON serialization."""
++    import numpy as np
++
++    if isinstance(value, np.generic):
++        return value.item()
++    raise TypeError(f"Object of type {type(value).__name__} is not JSON serializable")
++
++
+ def _record(kind: str, value: dict) -> None:
+     path = _step() / "manifest.json"
+     data = (
+@@ -50,7 +73,7 @@ def _record(kind: str, value: dict) -> None:
+     scratch.mkdir(exist_ok=True)
+     fd, name = tempfile.mkstemp(dir=scratch)
+     with os.fdopen(fd, "w") as stream:
+-        json.dump(data, stream, allow_nan=False, sort_keys=True)
++        json.dump(data, stream, allow_nan=False, sort_keys=True, default=_json_scalar)
+     os.replace(name, path)
+ 
+ 
+@@ -101,7 +124,9 @@ def save_model(model: Any, name: str) -> Path:
+ 
+ def save_json(value: object, name: str, kind: str = "report") -> Path:
+     path = _output(name)
+-    path.write_text(json.dumps(value, sort_keys=True, allow_nan=False), encoding="utf-8")
++    path.write_text(
++        json.dumps(value, sort_keys=True, allow_nan=False, default=_json_scalar), encoding="utf-8"
++    )
+     _artifact(path, kind)
+     return path
+ 
+diff --git a/tests/unit/test_row_fingerprints.py b/tests/unit/test_row_fingerprints.py
+index cb27b94..32cb54a 100644
+--- a/tests/unit/test_row_fingerprints.py
++++ b/tests/unit/test_row_fingerprints.py
+@@ -131,3 +131,46 @@ def test_v1_migration_and_failed_migration_preserves_index(tmp_path):
+     with sqlite3.connect(guard.path) as db:
+         assert db.execute("SELECT version FROM metadata").fetchone()[0] == 2
+     assert guard.contains_rows(frame.round(4).rename(columns=str.upper))
++
++
++def test_cell_lookup_uses_full_index_and_preserves_matches(tmp_path):
++    from mlca.privacy.rows import _CELL_MATCH_SQL
++
++    frame = pd.DataFrame({"a": [1.234567, 0.0], "b": [0.0, 1.234567], "c": ["yes", "no"]})
++    guard, _ = create_guard(tmp_path / "study", frame)
++    old = (
++        "SELECT row_id, column_name FROM cells WHERE dataset=? AND "
++        "((precision=6 AND digest=?) OR (precision=4 AND digest=?))"
++    )
++    with sqlite3.connect(guard.path) as db:
++        for value in [0.0, 1.234567, 1.235, "yes", "absent"]:
++            d6, d4 = guard._digest(value, 6), guard._digest(value, 4)
++            assert sorted(db.execute(old, ("registered:source", d6, d4))) == sorted(
++                db.execute(_CELL_MATCH_SQL, ("registered:source", d6, "registered:source", d4))
++            )
++        plan = [
++            r[3]
++            for r in db.execute(
++                "EXPLAIN QUERY PLAN " + _CELL_MATCH_SQL,
++                ("registered:source", "a", "registered:source", "b"),
++            )
++        ]
++        assert sum("dataset=? AND precision=? AND digest=?" in detail for detail in plan) == 2
++
++
++def test_json_table_and_records_are_checked_equally(tmp_path):
++    import json
++
++    from mlca.errors import MlcaUserError
++
++    frame = pd.DataFrame({"a": [1.234567, 8.876543], "b": [12.34567, 87.65432], "c": [123.4567, 876.5432]})
++    guard, _ = create_guard(tmp_path / "study", frame)
++    path = tmp_path / "table.json"
++    for orient in ["table", "records"]:
++        frame.round(4).rename(columns=str.upper).to_json(path, orient=orient)
++        assert guard.file_contains_rows(path)
++    path.write_text(json.dumps([{"name": "aggregate", "count": 200, "mean": 54.321}]))
++    assert not guard.file_contains_rows(path)
++    path.write_text(json.dumps({"arbitrary": [1, 2, 3]}))
++    with pytest.raises(MlcaUserError, match="Table JSON must"):
++        guard.file_contains_rows(path)
+diff --git a/tests/unit/test_smoke_fixes.py b/tests/unit/test_smoke_fixes.py
+index 06cf527..648b3d0 100644
+--- a/tests/unit/test_smoke_fixes.py
++++ b/tests/unit/test_smoke_fixes.py
+@@ -14,7 +14,12 @@ def provider_returning(finish_reason, refusal=None):
+     provider = CompatibleProvider.__new__(CompatibleProvider)
+     response = NS(
+         model_dump=lambda: {
+-            "choices": [{"message": {"content": "```python\nx = (", "refusal": refusal}, "finish_reason": finish_reason}],
++            "choices": [
++                {
++                    "message": {"content": "```python\nx = (", "refusal": refusal},
++                    "finish_reason": finish_reason,
++                }
++            ],
+             "usage": {"prompt_tokens": 10, "completion_tokens": 4096},
+         }
+     )
+@@ -54,7 +59,9 @@ def test_fit_record_rejects_arrays_with_a_repairable_message(monkeypatch):
+ 
+     import mlca_runtime
+ 
+-    with pytest.raises(mlca_runtime.FitRuleError, match="MLCA: fit_record needs the training pandas DataFrame"):
++    with pytest.raises(
++        mlca_runtime.FitRuleError, match="MLCA: fit_record needs the training pandas DataFrame"
++    ):
+         mlca_runtime.fit_record(object(), np.zeros((3, 2)), "train")
+ 
+ 
+@@ -69,7 +76,7 @@ def test_repair_diagnostics_quote_only_mlca_messages():
+     text = diagnostics({"stderr": stderr}, allow_samples=False)
+     assert "script line 12" in text and "inside mlca_runtime.fit_record" in text
+     assert "MLCA: fit_record needs the training pandas DataFrame" in text
+-    leaky = 'File "/x/script.py", line 3\nKeyError: \'patient 0042 value 13.1\'\n'
++    leaky = "File \"/x/script.py\", line 3\nKeyError: 'patient 0042 value 13.1'\n"
+     assert "0042" not in diagnostics({"stderr": leaky}, allow_samples=False)
+ 
+ 
+@@ -87,3 +94,22 @@ def test_static_check_allows_slash_separator_but_not_paths():
+     assert check('k = "a/b"\nname = k.split("/")[0] if "/" in k else k\n') == []
+     for literal in ("/etc/passwd", "~/data.csv", "../secret.csv"):
+         assert any("path literal" in v for v in check(f"open({literal!r})\n"))
++
++
++@pytest.mark.parametrize(
++    "stderr, hint",
++    [
++        ("ValueError: columns are missing: {'PATIENT_SECRET'}", "original raw feature columns"),
++        (
++            "ValueError: Specifying the columns using strings is only supported for dataframes. PATIENT_SECRET",
++            "original pandas feature DataFrame",
++        ),
++        ("TypeError: '_Inputs' object is not callable. PATIENT_SECRET", "dictionary of Paths"),
++    ],
++)
++def test_safe_library_hints_do_not_return_values(stderr, hint):
++    from mlca.runner.run_step import diagnostics
++
++    message = diagnostics({"stderr": stderr}, False)
++    assert hint in message
++    assert "PATIENT_SECRET" not in message
+diff --git a/tests/unit/test_worker_runtime_api.py b/tests/unit/test_worker_runtime_api.py
+index 6d9bf8c..9e5a36c 100644
+--- a/tests/unit/test_worker_runtime_api.py
++++ b/tests/unit/test_worker_runtime_api.py
+@@ -22,3 +22,87 @@ def test_write_and_repair_prompts_carry_the_signatures():
+     for text in (write, repair):
+         assert "{api}" not in text
+         assert "mlca_runtime.save_json(value: object, name: str" in text
++
++
++def test_repairs_keep_original_input_and_study_contract(monkeypatch):
++    from types import SimpleNamespace as NS
++
++    from mlca.roles.worker import Worker
++
++    original = "train: train.parquet; duration: followup; event: observed; _protocol is JSON"
++    monkeypatch.setattr("mlca.roles.worker.render_order", lambda *args: {"worker_prompt": original})
++    calls = []
++
++    def complete(role, messages, **kwargs):
++        calls.append(messages[0]["content"])
++        return NS(text="```python\npass\n```", request_id="test")
++
++    worker = Worker(NS(client=NS(complete=complete)))
++    monkeypatch.setattr(worker, "context", lambda *args: None)
++    action = NS(id="select", prompt="Select covariates", outputs=[])
++    worker.write_script(action, {}, {}, NS(), "s")
++    worker.repair_script(action, "pass", "UnicodeDecodeError", "s")
++    assert original in calls[-1]
++    assert "{original_order}" not in calls[-1]
++
++
++def test_work_order_explains_formats_and_pipeline_prediction():
++    write = prompt("worker_write.md", api=runtime_api())
++    assert "pandas.read_parquet" in write
++    assert "actual outcome columns" in write
++    assert "a second time" in write
++
++
++def test_runtime_contract_keeps_path_values_and_estimator_conventions_explicit():
++    api = runtime_api()
++    assert "Path objects, not metadata dicts" in api
++    assert "For lifelines CoxPHFitter" in api
++    assert "duration_col=" in api and "event_col=" in api
++    assert "For sklearn estimators" in api
++
++
++def test_worker_accepts_fenced_and_plain_python_with_same_boundaries():
++    from types import SimpleNamespace as NS
++
++    from mlca.roles.worker import Worker
++    from mlca.runner.static_checks import check
++
++    worker = Worker(NS())
++    source = "import mlca_runtime\nmlca_runtime.set_seed(42)"
++    assert worker._script(NS(text=source, request_id="plain")) == (source + "\n", "plain")
++    assert worker._script(NS(text="```python\n" + source + "\n```", request_id="fenced")) == (
++        source + "\n",
++        "fenced",
++    )
++    quoted = "import mlca_runtime\ntext = '```'"
++    assert worker._script(NS(text="```python\n" + quoted + "\n```", request_id="quoted"))[0] == quoted + "\n"
++    unsafe, _ = worker._script(NS(text="import os\nos.system('echo unsafe')", request_id="bad"))
++    assert any("forbidden call system" in item for item in check(unsafe))
++
++
++def test_worker_still_refuses_prose_json_and_multiple_code_blocks():
++    from types import SimpleNamespace as NS
++
++    import pytest
++
++    from mlca.errors import MlcaUserError
++    from mlca.roles.worker import Worker
++
++    worker = Worker(NS())
++    for text in [
++        "Here is the script: import mlca_runtime",
++        '{"name":"tool"}',
++        "```python\nimport os\n```\n```python\nimport sys\n```",
++    ]:
++        with pytest.raises(MlcaUserError):
++            worker._script(NS(text=text, request_id="bad"))
++
++
++def test_fit_refusal_explains_temporary_models_without_relaxing_guard():
++    from mlca.runner.static_checks import check
++
++    for method in ("fit", "fit_transform", "partial_fit"):
++        violations = check(f"temporary_model.{method}(training_frame)", require_fit=True)
++        assert any("fit must use mlca_runtime.fit_record" in item for item in violations)
++        assert any("temporary/univariable" in item for item in violations)
++    assert check("fit_record(model, training_frame, 'train')", require_fit=True) == []
+diff --git a/tests/unit/test_runtime_json_scalars.py b/tests/unit/test_runtime_json_scalars.py
+new file mode 100644
+index 0000000..0776c46
+--- /dev/null
++++ b/tests/unit/test_runtime_json_scalars.py
+@@ -0,0 +1,49 @@
++import json
++
++import numpy as np
++import pytest
++
++import mlca_runtime as runtime
++
++
++def test_save_json_supports_nested_numpy_scalars(tmp_path, monkeypatch):
++    monkeypatch.setenv("MLCA_STEP_DIR", str(tmp_path))
++    output = runtime.save_json(
++        {"count": np.int64(3), "nested": [np.bool_(True), np.float32(1.5)]}, "summary.json"
++    )
++    assert json.loads(output.read_text()) == {"count": 3, "nested": [True, 1.5]}
++
++
++def test_manifest_fact_supports_numpy_scalar(tmp_path, monkeypatch):
++    monkeypatch.setenv("MLCA_STEP_DIR", str(tmp_path))
++    runtime.record_fact_candidate("rows", np.int64(9), source="summary.json")
++    assert json.loads((tmp_path / "manifest.json").read_text())["facts"][0]["value"] == 9
++
++
++@pytest.mark.parametrize("value", [float("nan"), np.float32("nan"), np.float64("inf")])
++def test_json_still_rejects_nonfinite_numbers(tmp_path, monkeypatch, value):
++    monkeypatch.setenv("MLCA_STEP_DIR", str(tmp_path))
++    with pytest.raises(ValueError):
++        runtime.save_json({"value": value}, "summary.json")
++
++
++def test_json_still_rejects_arbitrary_objects(tmp_path, monkeypatch):
++    monkeypatch.setenv("MLCA_STEP_DIR", str(tmp_path))
++    with pytest.raises(TypeError):
++        runtime.save_json({"value": object()}, "summary.json")
++
++
++def test_named_inputs_report_safe_repairable_key_errors(tmp_path, monkeypatch):
++    monkeypatch.setenv("MLCA_STEP_DIR", str(tmp_path))
++    (tmp_path / "inputs.json").write_text(json.dumps({"train": {"path": str(tmp_path / "train.parquet")}}))
++    declared = runtime.inputs()
++    assert declared["train"] == tmp_path / "train.parquet"
++    assert declared.get("missing") is None
++    with pytest.raises(KeyError) as caught:
++        declared["private-example-identifier"]
++    assert str(caught.value).startswith("MLCA:")
++    assert "private-example-identifier" not in str(caught.value)
++    from mlca.runner.run_step import diagnostics
++
++    message = diagnostics({"stderr": "mlca_runtime.InputKeyError: " + str(caught.value)}, False)
++    assert "filenames are not keys" in message

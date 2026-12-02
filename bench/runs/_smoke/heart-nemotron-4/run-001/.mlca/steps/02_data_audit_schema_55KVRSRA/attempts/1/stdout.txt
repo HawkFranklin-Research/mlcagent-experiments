@@ -1,0 +1,2 @@
+Dataset shape: (303, 15)
+Total missing values: 6

@@ -1,0 +1,7 @@
+{
+  "base_commit": "387d277d76ed1fbaf9f70e436aee2eefae13de82",
+  "patch_file": "generic-fixes-v3.patch",
+  "patch_sha256": "9fa197b8b6198797537fe5e31703cbfffb32320f03d9e4cec3f6e4fc3606d506",
+  "kind": "development revision v3: safe library-contract error hints; not a measurement freeze",
+  "utc": "2026-10-14T22:13:09.864280+00:00"
+}

@@ -1,0 +1,22 @@
+{
+  "full_suite": {
+    "command": ".venv/bin/pytest -q",
+    "passed": 327,
+    "skipped": 1,
+    "duration_seconds": 1034.95,
+    "exit_code": 0
+  },
+  "focused_final": {
+    "passed": 21,
+    "duration_seconds": 0.07
+  },
+  "earlier_compatibility": {
+    "passed": 66,
+    "duration_seconds": 171.42
+  },
+  "ruff": "passed (src and tests)",
+  "format": "passed for changed Python files",
+  "git_diff_check": "passed",
+  "main_files_identical_to_tested_checkout": true,
+  "live_model_calls_in_tests": false
+}

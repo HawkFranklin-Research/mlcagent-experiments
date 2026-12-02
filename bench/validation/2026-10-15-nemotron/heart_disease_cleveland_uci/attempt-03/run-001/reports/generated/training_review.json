@@ -1,0 +1,1 @@
+{"decisions":[{"actor":"user:policy/34eb5da32546","effect":{"kind":"keep"},"question_id":"01M4Y6T0BM5C4GXMJ90H3C8NX6","rule":"train:leakage:num"}],"source":"frozen training rows only","split_id":"04_split_freeze_stratified_YCTZEMYV"}

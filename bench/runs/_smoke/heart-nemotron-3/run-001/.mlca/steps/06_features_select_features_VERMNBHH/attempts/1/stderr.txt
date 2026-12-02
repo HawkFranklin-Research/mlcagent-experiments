@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/runs/_smoke/heart-nemotron-3/run-001/.mlca/steps/06_features_select_features_VERMNBHH/attempts/1/script.py", line 61, in <module>
+    main()
+    ~~~~^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/runs/_smoke/heart-nemotron-3/run-001/.mlca/steps/06_features_select_features_VERMNBHH/attempts/1/script.py", line 45, in main
+    selector_fitted = mlca_runtime.fit_record(
+        selector,
+    ...<2 lines>...
+        y=y
+    )
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/runs/_smoke/heart-nemotron-3/run-001/.mlca/env/lib/python3.13/site-packages/mlca_runtime/__init__.py", line 133, in fit_record
+    digest = index_sha256(X.index)
+                          ^^^^^^^
+AttributeError: 'numpy.ndarray' object has no attribute 'index'

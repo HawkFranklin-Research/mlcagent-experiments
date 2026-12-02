@@ -1,0 +1,1 @@
+Rows: 569, Columns: 31, Missing total: 0

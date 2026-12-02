@@ -1,0 +1,3 @@
+Train shape: (8124, 16)
+Val shape: (2707, 16)
+Validation ROC AUC OVR: 0.9943

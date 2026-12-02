@@ -1,0 +1,3 @@
+Train features shape: (341, 30)
+Selected k: 20
+Number of selected features: 20

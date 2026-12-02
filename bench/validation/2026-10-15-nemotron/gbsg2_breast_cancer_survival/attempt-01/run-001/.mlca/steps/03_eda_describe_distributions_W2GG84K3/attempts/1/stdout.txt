@@ -1,0 +1,3 @@
+Loaded data shape: (686, 10)
+Numeric columns: 7, Categorical columns: 3
+Saved summary to: distributions.csv

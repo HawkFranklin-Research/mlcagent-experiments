@@ -1,0 +1,3 @@
+Train features shape: (8124, 16)
+Val features shape: (2707, 16)
+Numeric: 16, Categorical: 0

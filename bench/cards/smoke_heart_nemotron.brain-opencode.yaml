@@ -1,0 +1,37 @@
+mode: brain
+measurement_arm: worker
+guided: true
+data:
+- ../../../mlca-revized/benchmarks/datasets/heart_disease_cleveland_uci.csv
+template: tabular_classification
+brief:
+  aim: Predict the recorded outcome using the declared features
+  target: heart_disease_binary
+  unit: One subject
+  repeated_subjects: 'no'
+approval_policy:
+  confirm_subgoals: true
+  unlock_test: true
+  packages: []
+  note: Author-authorized single OpenCode brain smoke, 14 October 2026; declared policy
+    decisions, not a measured repetition
+per_run_budget_usd: 1
+total_budget_usd: 1
+max_turns: 200
+config:
+  providers:
+    router:
+      kind: openrouter
+      api_key_env: MLCA_KEYRING_OPENROUTER_KEY
+      request_cost_bound_usd: 0.01
+  roles:
+    navigator:
+      provider: router
+      model: nvidia/nemotron-3-super-120b-a12b:free
+    worker:
+      provider: router
+      model: nvidia/nemotron-3-super-120b-a12b:free
+client: opencode
+model: nvidia/nemotron-3-super-120b-a12b:free
+client_timeout_s: 600
+max_cooldowns: 0

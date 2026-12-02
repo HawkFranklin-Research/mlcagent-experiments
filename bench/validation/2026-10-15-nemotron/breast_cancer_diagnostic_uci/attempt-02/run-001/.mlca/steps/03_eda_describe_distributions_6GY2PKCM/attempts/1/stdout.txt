@@ -1,0 +1,5 @@
+Data shape: (569, 31)
+Numeric columns: 30
+Categorical columns: 1
+Target column: Diagnosis
+Saved summary to: distributions.csv

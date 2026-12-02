@@ -1,0 +1,4 @@
+Train shape: (136, 11)
+Val shape: (45, 11)
+Number of features: 9
+Excluded outcome columns: {'time', 'status'}

@@ -1,0 +1,1 @@
+{"facts": [], "fits": [{"estimator": "SelectKBest", "index_sha256": "c53341694cd0e1a44883a052085a1cd90edab046ef095170c52341b2779149d1", "partition": "train"}], "metrics": [], "outputs": [{"caption": "", "kind": "model", "name": "selector.pkl"}]}

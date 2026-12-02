@@ -1,0 +1,84 @@
+[
+  {
+    "dataset": "heart_disease_cleveland_uci",
+    "rows": 303,
+    "columns": 15,
+    "sha256": "d60c1050744de47db797974b237c3eca6cccb58742b2ccd7c619bb99b581873e",
+    "template": "tabular_classification",
+    "brief": {
+      "aim": "Predict the recorded outcome using the declared features",
+      "target": "heart_disease_binary",
+      "unit": "One subject",
+      "repeated_subjects": "no"
+    }
+  },
+  {
+    "dataset": "breast_cancer_diagnostic_uci",
+    "rows": 569,
+    "columns": 31,
+    "sha256": "5c2238c5d8c38eefbbe1238b1c88f25cdee5299ad5010eb2103dd4b1e6a1c715",
+    "template": "tabular_classification",
+    "brief": {
+      "aim": "Predict the recorded outcome using the declared features",
+      "target": "Diagnosis",
+      "unit": "One subject",
+      "repeated_subjects": "no"
+    }
+  },
+  {
+    "dataset": "dry_bean_uci",
+    "rows": 13611,
+    "columns": 17,
+    "sha256": "1330e4ccc5c54a925e43daf60d1409ac62dad2a21de9a25213765bee4b655787",
+    "template": "tabular_classification",
+    "brief": {
+      "aim": "Predict the recorded outcome using the declared features",
+      "target": "Class",
+      "unit": "One subject",
+      "repeated_subjects": "no"
+    }
+  },
+  {
+    "dataset": "adult_census_uci",
+    "rows": 48842,
+    "columns": 15,
+    "sha256": "82682cd3606b1c0592975abff21db758baed235950a2a9c02931c56f1b8157ee",
+    "template": "tabular_classification",
+    "brief": {
+      "aim": "Predict the recorded outcome using the declared features",
+      "target": "income",
+      "unit": "One subject",
+      "repeated_subjects": "no"
+    }
+  },
+  {
+    "dataset": "lung_cancer_survival",
+    "rows": 228,
+    "columns": 11,
+    "sha256": "81ea4657fd9d95cff85c8924792ea0442fd1106f0e318378caddc4fee0982395",
+    "template": "survival",
+    "brief": {
+      "aim": "Predict the recorded outcome using the declared features",
+      "target": "time",
+      "unit": "One subject",
+      "repeated_subjects": "no",
+      "duration": "time",
+      "event_column": "status"
+    }
+  },
+  {
+    "dataset": "gbsg2_breast_cancer_survival",
+    "rows": 686,
+    "columns": 10,
+    "sha256": "695954dbed9eaa619f9854f6c945bdccf5b21b12ea3fb46bd28797b9e8284d49",
+    "template": "survival",
+    "brief": {
+      "aim": "Predict the recorded outcome using the declared features",
+      "target": "time",
+      "unit": "One subject",
+      "repeated_subjects": "no",
+      "duration": "time",
+      "event_column": "cens"
+    }
+  }
+]

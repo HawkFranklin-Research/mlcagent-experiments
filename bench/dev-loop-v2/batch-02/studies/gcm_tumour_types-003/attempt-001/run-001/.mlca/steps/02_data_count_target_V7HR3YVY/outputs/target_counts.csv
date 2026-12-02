@@ -1,0 +1,15 @@
+class,n,share,low_frequency
+Leukemia,30,0.1579,False
+Lymphoma,22,0.1158,False
+CNS,20,0.1053,False
+Breast,11,0.05789,False
+Lung,11,0.05789,False
+Colorectal,11,0.05789,False
+Bladder,11,0.05789,False
+Renal,11,0.05789,False
+Pancreas,11,0.05789,False
+Ovary,11,0.05789,False
+Mesothelioma,11,0.05789,False
+Prostate,10,0.05263,False
+Melanoma,10,0.05263,False
+Uterus__Adeno,10,0.05263,False

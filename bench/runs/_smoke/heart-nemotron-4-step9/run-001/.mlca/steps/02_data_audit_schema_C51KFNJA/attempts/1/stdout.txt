@@ -1,0 +1,3 @@
+Data shape: (303, 15)
+Schema entries: 15
+Total missing values: 6

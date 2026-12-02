@@ -1,0 +1,7 @@
+metric,value,ci_low,ci_high
+roc_auc,0.9038,0.7332,1.0
+pr_auc,0.9564,0.8568,1.0
+balanced_accuracy,0.6923,0.5769,0.8333
+brier_score,0.1266,0.01082,0.2813
+sensitivity,0.3846,0.1538,0.6667
+specificity,1.0,1.0,1.0

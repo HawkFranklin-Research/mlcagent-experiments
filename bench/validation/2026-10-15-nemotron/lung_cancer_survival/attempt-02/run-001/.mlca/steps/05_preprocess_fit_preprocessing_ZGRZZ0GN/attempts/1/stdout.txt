@@ -1,0 +1,3 @@
+Train rows: 136
+Numeric features: 9
+Categorical features: 0

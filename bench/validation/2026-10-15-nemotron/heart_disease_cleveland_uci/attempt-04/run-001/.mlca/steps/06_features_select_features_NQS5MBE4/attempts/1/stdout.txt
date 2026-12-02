@@ -1,0 +1,3 @@
+Train shape: (181, 15)
+Features after preprocessing: 14
+Selected k: 14

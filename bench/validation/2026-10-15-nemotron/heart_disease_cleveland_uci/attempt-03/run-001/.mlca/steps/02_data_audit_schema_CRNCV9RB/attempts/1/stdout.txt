@@ -1,0 +1,2 @@
+Rows: 303, Columns: 15
+Total missing values: 6

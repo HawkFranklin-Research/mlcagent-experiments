@@ -1,0 +1,23 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/steps/07_features_select_features_XP5K3QZV/attempts/1/script.py", line 67, in <module>
+    main()
+    ~~~~^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/steps/07_features_select_features_XP5K3QZV/attempts/1/script.py", line 25, in main
+    X_train = train_df.drop(columns=[outcome_col] + excluded_cols)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/frame.py", line 6302, in drop
+    return super().drop(
+           ~~~~~~~~~~~~^
+        labels=labels,
+        ^^^^^^^^^^^^^^
+    ...<5 lines>...
+        errors=errors,
+        ^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/generic.py", line 4632, in drop
+    obj = obj._drop_axis(labels, axis, level=level, errors=errors)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/generic.py", line 4674, in _drop_axis
+    new_axis = axis.drop(labels, errors=errors)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 7268, in drop
+    raise KeyError(f"{labels[mask].tolist()} not found in axis")
+KeyError: "['marital-status'] not found in axis"

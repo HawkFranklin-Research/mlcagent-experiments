@@ -1,0 +1,12 @@
+/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:68: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:68: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:68: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:68: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:68: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)
+/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/metrics/cluster/_supervised.py:68: UserWarning: Clustering metrics expects discrete values but received continuous values for label, and binary values for target
+  warnings.warn(msg, UserWarning)

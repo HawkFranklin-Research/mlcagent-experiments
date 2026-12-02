@@ -1,0 +1,1 @@
+{"facts": [], "fits": [{"estimator": "ColumnTransformer", "index_sha256": "60f6ba203ddaeb7e094652a709f279182665eac371c5feca339091cfeb6f38c0", "partition": "train"}], "metrics": [], "outputs": [{"caption": "", "kind": "model", "name": "preprocessor.pkl"}]}

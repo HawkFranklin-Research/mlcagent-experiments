@@ -1,0 +1,3 @@
+Train samples: 341, features: 30
+Val samples: 113, features: 30
+Validation ROC‑AUC: 0.9859

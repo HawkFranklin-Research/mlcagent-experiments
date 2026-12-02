@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/heart_disease_cleveland_uci/attempt-03/run-001/.mlca/steps/06_features_select_features_VPSS6MDZ/attempts/1/script.py", line 39, in <module>
+    with open(preprocessor_path.open("rb")) as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected str, bytes or os.PathLike object, not BufferedReader

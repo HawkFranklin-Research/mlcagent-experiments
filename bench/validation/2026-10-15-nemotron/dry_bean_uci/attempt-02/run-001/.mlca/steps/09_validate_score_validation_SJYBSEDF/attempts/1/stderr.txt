@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/steps/09_validate_score_validation_SJYBSEDF/attempts/1/script.py", line 50, in <module>
+    task_type = protocol.get("task", {}).get("type", brief.get("task", {}).get("type", "binary"))
+                                                     ^^^^^
+NameError: name 'brief' is not defined

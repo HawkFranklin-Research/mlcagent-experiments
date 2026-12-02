@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/steps/06_features_select_features_B64CCT9F/attempts/1/script.py", line 63, in <module>
+    main()
+    ~~~~^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/steps/06_features_select_features_B64CCT9F/attempts/1/script.py", line 41, in main
+    X_train_trans = pd.DataFrame(X_train_trans_arr, index=X_train_raw.index, columns=feat_names)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/frame.py", line 852, in __init__
+    mgr = ndarray_to_mgr(
+        data,
+    ...<3 lines>...
+        copy=copy,
+    )
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/internals/construction.py", line 299, in ndarray_to_mgr
+    _check_values_indices_shape_match(values, index, columns)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/adult_census_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/internals/construction.py", line 372, in _check_values_indices_shape_match
+    raise ValueError(f"Shape of passed values is {passed}, indices imply {implied}")
+ValueError: Shape of passed values is (29275, 1), indices imply (29275, 101)

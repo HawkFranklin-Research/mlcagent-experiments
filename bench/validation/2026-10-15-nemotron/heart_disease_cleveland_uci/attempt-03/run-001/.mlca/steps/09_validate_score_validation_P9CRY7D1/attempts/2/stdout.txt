@@ -1,0 +1,5 @@
+Validation samples: 59
+Features used: 14
+Models evaluated: ['logistic', 'alternative']
+Best model: logistic (val ROC AUC = 1.0000)
+Metrics saved to: validation_metrics.csv

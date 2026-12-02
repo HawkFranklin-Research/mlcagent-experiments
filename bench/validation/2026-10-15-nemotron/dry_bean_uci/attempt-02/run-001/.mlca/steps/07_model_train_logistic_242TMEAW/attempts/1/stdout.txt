@@ -1,0 +1,3 @@
+Train samples: 8124, Features: 16
+Val samples: 2707, Features: 16
+Validation ROC AUC OvR: 0.9944

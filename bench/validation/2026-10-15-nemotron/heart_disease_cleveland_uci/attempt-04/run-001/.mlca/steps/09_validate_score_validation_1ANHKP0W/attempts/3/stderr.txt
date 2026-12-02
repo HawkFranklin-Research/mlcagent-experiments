@@ -1,0 +1,34 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/heart_disease_cleveland_uci/attempt-04/run-001/.mlca/steps/09_validate_score_validation_1ANHKP0W/attempts/3/script.py", line 48, in <module>
+    y_prob_log = predict_proba(logistic_model, X_val)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/heart_disease_cleveland_uci/attempt-04/run-001/.mlca/steps/09_validate_score_validation_1ANHKP0W/attempts/3/script.py", line 44, in predict_proba
+    X_sel = selector.transform(X_pre)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/heart_disease_cleveland_uci/attempt-04/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/utils/_set_output.py", line 327, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/heart_disease_cleveland_uci/attempt-04/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/feature_selection/_base.py", line 109, in transform
+    X = validate_data(
+        self,
+    ...<5 lines>...
+        reset=False,
+    )
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/heart_disease_cleveland_uci/attempt-04/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/utils/validation.py", line 3016, in validate_data
+    _check_feature_names(_estimator, X, reset=reset)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/heart_disease_cleveland_uci/attempt-04/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/utils/validation.py", line 2868, in _check_feature_names
+    raise ValueError(message)
+ValueError: The feature names should match those that were passed during fit.
+Feature names unseen at fit time:
+- num__age
+- num__ca
+- num__chol
+- num__cp
+- num__exang
+- ...
+Feature names seen at fit time, yet now missing:
+- f0
+- f1
+- f10
+- f11
+- f12
+- ...
+

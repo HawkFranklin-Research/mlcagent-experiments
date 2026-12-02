@@ -1,0 +1,6 @@
+Saved distributions.csv to /home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-03/run-001/.mlca/steps/03_eda_describe_distributions_M6KN2WCA/attempts/1/outputs/distributions.csv
+Data shape: (228, 11)
+Numeric features: 9
+Categorical features: 0
+Groups summarized: 3
+Summary rows: 27

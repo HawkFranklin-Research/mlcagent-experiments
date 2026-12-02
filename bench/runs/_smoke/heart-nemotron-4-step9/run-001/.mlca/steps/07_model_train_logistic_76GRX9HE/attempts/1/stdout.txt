@@ -1,0 +1,3 @@
+Train rows: 181
+Val rows: 59
+Validation ROC AUC: 1.0000

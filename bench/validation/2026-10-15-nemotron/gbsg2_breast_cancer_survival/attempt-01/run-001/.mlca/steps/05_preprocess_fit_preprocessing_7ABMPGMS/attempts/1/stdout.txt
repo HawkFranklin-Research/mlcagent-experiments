@@ -1,0 +1,5 @@
+Train shape: (411, 10)
+Val shape: (137, 10)
+Numeric features: 5
+Categorical features: 3
+Preprocessor saved.

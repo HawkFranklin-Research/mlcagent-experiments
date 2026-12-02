@@ -1,0 +1,1 @@
+Rows: 686, Columns: 10, Total missing: 0

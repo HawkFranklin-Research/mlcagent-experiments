@@ -1,0 +1,2 @@
+Data shape: (13543, 17)
+Numeric columns: 16, Categorical columns: 1

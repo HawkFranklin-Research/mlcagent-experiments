@@ -1,0 +1,3 @@
+Loaded data shape: (686, 10)
+Numeric columns: 7, Categorical columns: 3
+Saved summary to: /home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-02/run-001/.mlca/steps/03_eda_describe_distributions_E4DYVQ9W/attempts/1/outputs/distributions.csv

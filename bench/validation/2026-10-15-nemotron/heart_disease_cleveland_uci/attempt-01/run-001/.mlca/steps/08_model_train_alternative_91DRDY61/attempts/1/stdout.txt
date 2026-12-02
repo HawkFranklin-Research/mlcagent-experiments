@@ -1,0 +1,2 @@
+Training samples: 181
+Validation ROC AUC: 1.0000

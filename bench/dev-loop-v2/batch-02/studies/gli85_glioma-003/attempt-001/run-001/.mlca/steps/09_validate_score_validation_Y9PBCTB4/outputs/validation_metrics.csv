@@ -1,0 +1,9 @@
+model,metric,value,threshold
+logistic,roc_auc,0.7455,
+logistic,pr_auc,0.8469,
+logistic,balanced_accuracy,0.8,0.692
+logistic,brier_score,0.1329,
+alternative,roc_auc,0.8182,
+alternative,pr_auc,0.9193,
+alternative,balanced_accuracy,0.7727,0.999
+alternative,brier_score,0.1851,

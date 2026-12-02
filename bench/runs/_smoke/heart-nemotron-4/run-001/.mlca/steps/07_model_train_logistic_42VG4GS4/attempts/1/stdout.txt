@@ -1,0 +1,3 @@
+Train shape: (181, 14)
+Val shape: (59, 14)
+Validation ROC AUC: 1.0000

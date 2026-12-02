@@ -1,0 +1,4 @@
+Train rows: 136
+Preprocessed features: 9
+Selected features: 5
+Top selected: num__ph.ecog

@@ -1,0 +1,5 @@
+Dataset shape: (228, 11)
+Numeric columns: 11
+Categorical columns: 0
+Classes in status: [np.int64(1), np.int64(0)]
+Saved distributions.csv

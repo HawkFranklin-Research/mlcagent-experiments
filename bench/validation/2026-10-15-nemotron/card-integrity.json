@@ -1,0 +1,97 @@
+[
+  {
+    "dataset": "adult_census_uci",
+    "attempt": "attempt-01",
+    "saved_card_matches": false
+  },
+  {
+    "dataset": "adult_census_uci",
+    "attempt": "attempt-02",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "adult_census_uci",
+    "attempt": "attempt-03",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "breast_cancer_diagnostic_uci",
+    "attempt": "attempt-01",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "breast_cancer_diagnostic_uci",
+    "attempt": "attempt-02",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "breast_cancer_diagnostic_uci",
+    "attempt": "attempt-03",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "dry_bean_uci",
+    "attempt": "attempt-01",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "dry_bean_uci",
+    "attempt": "attempt-02",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "gbsg2_breast_cancer_survival",
+    "attempt": "attempt-01",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "gbsg2_breast_cancer_survival",
+    "attempt": "attempt-02",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "gbsg2_breast_cancer_survival",
+    "attempt": "attempt-03",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "heart_disease_cleveland_uci",
+    "attempt": "attempt-01",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "heart_disease_cleveland_uci",
+    "attempt": "attempt-02",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "heart_disease_cleveland_uci",
+    "attempt": "attempt-03",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "heart_disease_cleveland_uci",
+    "attempt": "attempt-04",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "lung_cancer_survival",
+    "attempt": "attempt-01",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "lung_cancer_survival",
+    "attempt": "attempt-02",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "lung_cancer_survival",
+    "attempt": "attempt-03",
+    "saved_card_matches": true
+  },
+  {
+    "dataset": "lung_cancer_survival",
+    "attempt": "attempt-04",
+    "saved_card_matches": true
+  }
+]

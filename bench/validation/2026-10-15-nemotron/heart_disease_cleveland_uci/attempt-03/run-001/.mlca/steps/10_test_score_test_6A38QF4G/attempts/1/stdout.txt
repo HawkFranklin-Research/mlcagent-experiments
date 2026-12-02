@@ -1,0 +1,5 @@
+Chosen model: logistic
+Test set size: 63
+Validation ROC AUC (logistic): 1.0000
+Validation ROC AUC (alternative): 1.0000
+Test ROC AUC: 0.9990 [0.9939, 1.0000]

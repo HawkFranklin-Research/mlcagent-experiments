@@ -1,0 +1,19 @@
+/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/utils/validation.py:2823: UserWarning: X has feature names, but SelectKBest was fitted without feature names
+  warnings.warn(
+/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/utils/validation.py:2823: UserWarning: X has feature names, but SelectKBest was fitted without feature names
+  warnings.warn(
+/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/utils/validation.py:2823: UserWarning: X has feature names, but SelectKBest was fitted without feature names
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/steps/11_test_score_test_2Q8R2YK7/attempts/3/script.py", line 153, in <module>
+    main()
+    ~~~~^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/steps/11_test_score_test_2Q8R2YK7/attempts/3/script.py", line 77, in main
+    val_proba = model.predict_proba(X_val)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/pipeline.py", line 925, in predict_proba
+    Xt = transform.transform(Xt)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/utils/_set_output.py", line 327, in wrapped
+    data_to_wrap = f(self, X, *args, **kwargs)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/compose/_column_transformer.py", line 1066, in transform
+    raise ValueError(f"columns are missing: {diff}")
+ValueError: columns are missing: {'Eccentricity', 'Solidity', 'Extent', 'Roundness', 'ShapeFactor1', 'Compactness', 'MinorAxisLength', 'MajorAxisLength', 'ShapeFactor4', 'AspectRatio', 'ConvexArea', 'EquivDiameter', 'ShapeFactor3', 'ShapeFactor2', 'Area', 'Perimeter'}

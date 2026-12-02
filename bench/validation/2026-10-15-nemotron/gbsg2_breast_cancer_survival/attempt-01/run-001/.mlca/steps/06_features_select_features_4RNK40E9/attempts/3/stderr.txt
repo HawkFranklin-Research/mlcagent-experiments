@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/gbsg2_breast_cancer_survival/attempt-01/run-001/.mlca/steps/06_features_select_features_4RNK40E9/attempts/3/script.py", line 13, in <module>
+    train_path = inputs["train.parquet"]
+                 ~~~~~~^^^^^^^^^^^^^^^^^
+KeyError: 'train.parquet'

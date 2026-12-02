@@ -1,0 +1,2 @@
+Dataset shape: 48794 rows × 14 columns
+Total missing values: 2203

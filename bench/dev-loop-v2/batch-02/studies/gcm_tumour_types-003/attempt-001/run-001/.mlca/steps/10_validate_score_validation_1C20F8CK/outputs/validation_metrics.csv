@@ -1,0 +1,5 @@
+model,metric,value,threshold
+08_model_train_logistic_SXT0E7SD,roc_auc_ovr,0.8445,
+08_model_train_logistic_SXT0E7SD,f1_macro,0.3754,
+09_model_train_alternative_H4Z5MZEV,roc_auc_ovr,0.76,
+09_model_train_alternative_H4Z5MZEV,f1_macro,0.2488,

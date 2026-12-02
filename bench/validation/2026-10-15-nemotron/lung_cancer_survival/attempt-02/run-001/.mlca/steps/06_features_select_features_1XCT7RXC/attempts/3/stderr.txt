@@ -1,0 +1,39 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-02/run-001/.mlca/steps/06_features_select_features_1XCT7RXC/attempts/3/script.py", line 103, in <module>
+    main()
+    ~~~~^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-02/run-001/.mlca/steps/06_features_select_features_1XCT7RXC/attempts/3/script.py", line 82, in main
+    _ = mlca_runtime.fit_record(final_cph, X=X_sel, partition='train')
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/mlca_runtime/__init__.py", line 171, in fit_record
+    estimator_or_pipeline.fit(X, y, **kwargs) if y is not None else estimator_or_pipeline.fit(X, **kwargs)
+                                                                    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/utils/__init__.py", line 56, in f
+    return function(model, *args, **kwargs)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/fitters/coxph_fitter.py", line 290, in fit
+    self._model = self._fit_model(
+                  ~~~~~~~~~~~~~~~^
+        df,
+        ^^^
+    ...<12 lines>...
+        fit_options=fit_options,
+        ^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/fitters/coxph_fitter.py", line 610, in _fit_model
+    return self._fit_model_breslow(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/fitters/coxph_fitter.py", line 623, in _fit_model_breslow
+    model.fit(*args, **kwargs)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/utils/__init__.py", line 56, in f
+    return function(model, *args, **kwargs)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/fitters/coxph_fitter.py", line 1229, in fit
+    X, T, E, weights, entries, original_index, self._clusters = self._preprocess_dataframe(df)
+                                                                ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/lifelines/fitters/coxph_fitter.py", line 1306, in _preprocess_dataframe
+    df = df.sort_values(by=sort_by)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/frame.py", line 8361, in sort_values
+    k = self._get_label_or_level_values(by[0], axis=axis)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/generic.py", line 1764, in _get_label_or_level_values
+    raise KeyError(key)
+KeyError: None

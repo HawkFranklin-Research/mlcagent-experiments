@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-01/run-001/.mlca/steps/08_model_train_alternative_HCQSXZ14/attempts/1/script.py", line 33, in <module>
+    target_col = protocol.get("task", {}).get("target", brief.get("columns", {}).get("target", "Class"))
+                                                        ^^^^^
+NameError: name 'brief' is not defined

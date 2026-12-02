@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/runs/_smoke/heart-nemotron-3/run-001/.mlca/steps/03_eda_describe_distributions_XG6A2PG0/attempts/1/script.py", line 94, in <module>
+    main()
+    ~~~~^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/runs/_smoke/heart-nemotron-3/run-001/.mlca/steps/03_eda_describe_distributions_XG6A2PG0/attempts/1/script.py", line 81, in main
+    summary[col] = summary[col].round(4)
+                   ~~~~~~~~~~~~~~~~~~^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/runs/_smoke/heart-nemotron-3/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/series.py", line 2597, in round
+    result = lib.map_infer(values, lambda x: round(x, decimals), convert=False)
+  File "pandas/_libs/lib.pyx", line 3071, in pandas._libs.lib.map_infer
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/runs/_smoke/heart-nemotron-3/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/series.py", line 2597, in <lambda>
+    result = lib.map_infer(values, lambda x: round(x, decimals), convert=False)
+                                             ~~~~~^^^^^^^^^^^^^
+TypeError: type NAType doesn't define __round__ method

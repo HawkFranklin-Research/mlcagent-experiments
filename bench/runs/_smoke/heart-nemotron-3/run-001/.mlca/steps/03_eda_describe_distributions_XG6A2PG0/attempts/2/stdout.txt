@@ -1,0 +1,2 @@
+Features: 15 (numeric:15, categorical:0)
+Summary rows: 45

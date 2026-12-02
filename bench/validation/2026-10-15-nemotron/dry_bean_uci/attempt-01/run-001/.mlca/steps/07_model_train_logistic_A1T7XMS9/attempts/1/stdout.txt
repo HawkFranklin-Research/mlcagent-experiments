@@ -1,0 +1,2 @@
+Train shape: (8124, 16)
+Number of classes: 7

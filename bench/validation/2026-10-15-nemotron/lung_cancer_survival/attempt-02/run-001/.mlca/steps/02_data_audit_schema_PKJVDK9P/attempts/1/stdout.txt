@@ -1,0 +1,1 @@
+Data shape: (228, 11), Total missing values: 67

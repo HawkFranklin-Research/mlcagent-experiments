@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-04/run-001/.mlca/steps/08_model_train_cox_M2M51NTQ/attempts/3/script.py", line 39, in <module>
+    X_train_sel = X_train_pre[list(selector)]
+                  ~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-04/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/frame.py", line 4384, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-04/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 6302, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/lung_cancer_survival/attempt-04/run-001/.mlca/env/lib/python3.13/site-packages/pandas/core/indexes/base.py", line 6352, in _raise_if_missing
+    raise KeyError(f"None of [{key}] are in the [{axis_name}]")
+KeyError: "None of [Index(['num__ph.ecog', 'num__pat.karno', 'num__ph.karno', 'num__sex',\n       'num__age'],\n      dtype='str')] are in the [columns]"

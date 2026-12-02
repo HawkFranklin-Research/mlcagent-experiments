@@ -1,0 +1,1 @@
+{"facts": [{"key": "n_rows", "source": "schema.json", "unit": null, "value": 228}, {"key": "n_columns", "source": "schema.json", "unit": null, "value": 11}, {"key": "missing.total", "source": "schema.json", "unit": null, "value": 67}], "fits": [], "metrics": [], "outputs": [{"caption": "Column-wise summary", "kind": "table", "name": "schema.json"}]}

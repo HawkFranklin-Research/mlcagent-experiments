@@ -1,0 +1,5 @@
+Train rows: 181
+Val rows: 59
+Numeric columns: 14
+Categorical columns: 0
+Preprocessor fitted and saved as preprocessor.pkl

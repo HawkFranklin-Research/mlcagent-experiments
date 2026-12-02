@@ -1,0 +1,5 @@
+Data shape: (228, 11)
+Numeric columns: 11
+Categorical columns: 0
+Missing values total: 67
+Summary saved to distributions.csv

@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/runs/heart_disease_cleveland_uci/nvidia__nemotron-3-super-120b-a12b_free/smoke-20261014-driver-02/run-001/.mlca/steps/02_data_audit_schema_TDZBFDN5/attempts/1/script.py", line 39, in <module>
+    save_table(summary_df, "schema.json")
+    ^^^^^^^^^^
+NameError: name 'save_table' is not defined

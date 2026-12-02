@@ -1,0 +1,7 @@
+{
+  "base_commit": "387d277d76ed1fbaf9f70e436aee2eefae13de82",
+  "patch_file": "generic-fixes-v2.patch",
+  "patch_sha256": "e9a7deca1adf044d5adf51478302ce99b9c31145c167470c79ed4bd66f99c33a",
+  "kind": "development revision v2: standalone Python parser; not a measurement freeze",
+  "utc": "2026-10-14T22:08:49.596372+00:00"
+}

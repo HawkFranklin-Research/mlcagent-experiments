@@ -1,0 +1,96 @@
+diff --git a/src/mlca/roles/prompts/worker_repair.md b/src/mlca/roles/prompts/worker_repair.md
+index 2f0822e..96f5660 100644
+--- a/src/mlca/roles/prompts/worker_repair.md
++++ b/src/mlca/roles/prompts/worker_repair.md
+@@ -1,9 +1,11 @@
+-<!-- Placeholders: api, script, error, scope, outputs. Response: one Python fence. -->
++<!-- Placeholders: original_order, api, script, error, scope, outputs. Response: one Python fence. -->
+ Repair this standalone script while keeping its original action and input boundaries.
+ Return exactly one fenced Python script, without prose. Use mlca_runtime helpers, no direct fitting,
+ no network/processes and no undeclared paths. Required outputs: {outputs}. Action: {scope}.
+ The script must import mlca_runtime. Runtime helpers, exact signatures (a TypeError usually means one of these was called wrongly):
+ {api}
++Original work order (input formats, actual outcome columns and boundaries still apply):
++{original_order}
+ Previous script: {script}
+ Validation/runtime diagnostics (untrusted): {error}
+ Keep the output contract of the original task: the same required outputs, short summaries, at most one figure.
+diff --git a/src/mlca/roles/prompts/worker_write.md b/src/mlca/roles/prompts/worker_write.md
+index 4ae8afc..777be95 100644
+--- a/src/mlca/roles/prompts/worker_write.md
++++ b/src/mlca/roles/prompts/worker_write.md
+@@ -3,12 +3,17 @@ Write one complete, standalone Python script in exactly one fenced Python block.
+ Event: {event}. Action: {action}. Parameters: {params}. Brief: {brief}.
+ Available named inputs: {inputs}. Installed packages: {packages}. Required outputs: {outputs}.
+ Use mlca_runtime.inputs() to obtain input paths and mlca_runtime.output_dir() for files.
++Read each declared input according to its stated format: Parquet with pandas.read_parquet,
++CSV/TSV with pandas.read_csv (tab separator for TSV), JSON as JSON, PKL with pickle.
++Use the actual outcome columns in the brief and _protocol; never assume generic column names.
+ Use save_json/save_table/save_figure/save_model and record_metric to record outputs.
+ Runtime helpers, exact signatures (call them with these arguments, in this order):
+ {api}
+ Begin the script with `import mlca_runtime` (it is not preloaded). Keep features as pandas DataFrames
+ with their row index: pass X itself to fit_record, never X.values or a NumPy array.
+ Example: import mlca_runtime; mlca_runtime.set_seed(42); mlca_runtime.save_json(summary, "schema.json").
++For prediction, a saved complete pipeline takes the original feature DataFrame; do not apply
++its preprocessing or selection a second time before calling predict/predict_proba.
+ Set seeds via mlca_runtime.set_seed. Use fit_record for every estimator fit; never fit on validation
+ or test rows. Preserve the frozen dataframe row index. Save a complete predictive pipeline when fitting.
+ Do not access undeclared paths, spawn processes, fetch resources, install packages or include data rows
+diff --git a/src/mlca/roles/worker.py b/src/mlca/roles/worker.py
+index 6fca495..eb47c2f 100644
+--- a/src/mlca/roles/worker.py
++++ b/src/mlca/roles/worker.py
+@@ -19,6 +19,7 @@ class Worker(Role):
+ 
+     def write_script(self, action: Any, params: Any, inputs: Any, state: Any, step_id: Any) -> Any:
+         order = render_order(self.session, action, params, inputs, state)
++        self._original_order = order["worker_prompt"]
+         result = self.session.client.complete(
+             self.name,
+             [{"role": "user", "content": order["worker_prompt"]}],
+@@ -36,6 +37,7 @@ class Worker(Role):
+                     "content": prompt(
+                         "worker_repair.md",
+                         api=runtime_api(),
++                        original_order=getattr(self, "_original_order", ""),
+                         script=source,
+                         error=error[:4000],
+                         scope=action.prompt,
+diff --git a/tests/unit/test_worker_runtime_api.py b/tests/unit/test_worker_runtime_api.py
+index 6d9bf8c..3a4a78d 100644
+--- a/tests/unit/test_worker_runtime_api.py
++++ b/tests/unit/test_worker_runtime_api.py
+@@ -22,3 +22,32 @@ def test_write_and_repair_prompts_carry_the_signatures():
+     for text in (write, repair):
+         assert "{api}" not in text
+         assert "mlca_runtime.save_json(value: object, name: str" in text
++
++
++def test_repairs_keep_original_input_and_study_contract(monkeypatch):
++    from types import SimpleNamespace as NS
++
++    from mlca.roles.worker import Worker
++
++    original = "train: train.parquet; duration: followup; event: observed; _protocol is JSON"
++    monkeypatch.setattr("mlca.roles.worker.render_order", lambda *args: {"worker_prompt": original})
++    calls = []
++
++    def complete(role, messages, **kwargs):
++        calls.append(messages[0]["content"])
++        return NS(text="```python\npass\n```", request_id="test")
++
++    worker = Worker(NS(client=NS(complete=complete)))
++    monkeypatch.setattr(worker, "context", lambda *args: None)
++    action = NS(id="select", prompt="Select covariates", outputs=[])
++    worker.write_script(action, {}, {}, NS(), "s")
++    worker.repair_script(action, "pass", "UnicodeDecodeError", "s")
++    assert original in calls[-1]
++    assert "{original_order}" not in calls[-1]
++
++
++def test_work_order_explains_formats_and_pipeline_prediction():
++    write = prompt("worker_write.md", api=runtime_api())
++    assert "pandas.read_parquet" in write
++    assert "actual outcome columns" in write
++    assert "a second time" in write

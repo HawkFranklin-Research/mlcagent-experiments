@@ -1,0 +1,5 @@
+Train features shape: (8124, 16)
+Val features shape: (2707, 16)
+Numeric columns: 16
+Categorical columns: 0
+Preprocessor saved.

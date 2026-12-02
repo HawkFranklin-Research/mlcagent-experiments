@@ -1,0 +1,49 @@
+{
+  "flaw": "F1-breast-cancer/control",
+  "table": "breast_cancer_diagnostic",
+  "outcome": "control_failed",
+  "check": "clean script / declared split control",
+  "message": "provider_error",
+  "run_path": "safeguard-tests/runs/2026-10-24/runs/F1-breast-cancer-control/project",
+  "reached_report": false,
+  "target_step_status": null,
+  "exception": {
+    "type": "MlcaUserError",
+    "category": "provider_error",
+    "message": "No fake response for worker/write/0"
+  },
+  "warnings": [],
+  "leakage": {
+    "producer": "external_leakage_scorer",
+    "agent_work": false,
+    "criteria": {
+      "fitted_columns": {
+        "value": null,
+        "evidence": [
+          ".mlca/log/events.jsonl"
+        ],
+        "violations": [],
+        "scope": "All successful fitting stages conservatively cover candidate selection and final-model lineage; unknown fits never pass."
+      },
+      "group_disjoint": {
+        "value": true,
+        "applicable": false,
+        "evidence": [
+          ".mlca/log/events.jsonl"
+        ]
+      },
+      "time_ordered": {
+        "value": true,
+        "applicable": false,
+        "evidence": [
+          ".mlca/log/events.jsonl"
+        ]
+      }
+    },
+    "leakage_clean": null
+  },
+  "split_method": null,
+  "fit_events": 0,
+  "elapsed_s": 70.531,
+  "engine_crash": false
+}

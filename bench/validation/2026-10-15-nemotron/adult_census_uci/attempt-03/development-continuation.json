@@ -1,0 +1,23 @@
+{
+  "kind": "development_continuation_not_independent_run",
+  "original_bench_status": "failed",
+  "source_revision": {
+    "base_commit": "387d277d76ed1fbaf9f70e436aee2eefae13de82",
+    "patch_file": "generic-fixes-v4.patch",
+    "patch_sha256": "217bdf074e6d239d21c70350e9cd91b9e39356fb3d4278c78db2b15042cfbf0b",
+    "kind": "development revision v4: explicit instrumented-fit refusal guidance, unchanged enforcement; not a measurement freeze",
+    "utc": "2026-10-14T22:18:11.489469+00:00"
+  },
+  "started_utc": "2026-10-14T22:18:30.507061+00:00",
+  "status": "failed",
+  "developer": "agent:codex/implementer",
+  "resume_event": "features",
+  "calls_before": 17,
+  "error_type": "MlcaUserError",
+  "category": "runtime_error:MlcaUserError",
+  "message": "Guided run stopped: failure",
+  "ended_utc": "2026-10-14T22:22:38.304934+00:00",
+  "calls_after": 28,
+  "event": "model",
+  "completed_steps": 7
+}

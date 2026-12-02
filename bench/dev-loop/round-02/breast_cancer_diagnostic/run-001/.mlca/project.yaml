@@ -1,0 +1,45 @@
+project_id: 01M513TXXXTA34A7HAYR01ARM4
+template_id: tabular_classification
+template_version: 0.3.0
+template_sha256: 3e05fa635f8ea5be67ae4c54d9611e2d47763ba64d846fd99ea2e31882a7d0d7
+config:
+  measurement_arm: worker
+  catalog:
+    selected: []
+  chatgpt_auth:
+    client_id: null
+  providers:
+    free_router:
+      kind: openrouter
+      oauth_client_id: null
+      base_url: null
+      api_key_env: OPENROUTER_API_KEY
+      script: null
+      structured_outputs: null
+      timeout_s: 90.0
+      request_cost_bound_usd: 0.0
+      requests_per_minute: 16.0
+  roles:
+    navigator:
+      provider: free_router
+      model: openrouter/free
+      temperature: 0.0
+      max_output_tokens: 16384
+    worker:
+      provider: free_router
+      model: openrouter/free
+      temperature: 0.0
+      max_output_tokens: 16384
+  privacy:
+    allow_sample_rows: false
+    store_payloads: true
+    provider_data_collection: null
+    zero_data_retention: false
+  budgets:
+    turn_max_usd: 1.0
+    session_max_usd: 10.0
+    worker_max_attempts: 3
+  sandbox:
+    allow_level_b: false
+  mcp:
+    mode: brain

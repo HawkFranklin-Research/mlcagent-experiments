@@ -1,0 +1,7 @@
+{
+  "base_commit": "387d277d76ed1fbaf9f70e436aee2eefae13de82",
+  "patch_file": "generic-fixes-v4.patch",
+  "patch_sha256": "217bdf074e6d239d21c70350e9cd91b9e39356fb3d4278c78db2b15042cfbf0b",
+  "kind": "development revision v4: explicit instrumented-fit refusal guidance, unchanged enforcement; not a measurement freeze",
+  "utc": "2026-10-14T22:18:11.489469+00:00"
+}

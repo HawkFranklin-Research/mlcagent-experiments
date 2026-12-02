@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/heart_disease_cleveland_uci/attempt-01/run-001/.mlca/steps/06_features_select_features_10SX6SH7/attempts/1/script.py", line 30, in <module>
+    feature_names = preprocessor.get_feature_names_out(train_df.columns)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/heart_disease_cleveland_uci/attempt-01/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/compose/_column_transformer.py", line 611, in get_feature_names_out
+    input_features = _check_feature_names_in(self, input_features)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/heart_disease_cleveland_uci/attempt-01/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/utils/validation.py", line 2424, in _check_feature_names_in
+    raise ValueError("input_features is not equal to feature_names_in_")
+ValueError: input_features is not equal to feature_names_in_

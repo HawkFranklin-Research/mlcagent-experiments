@@ -1,0 +1,5 @@
+Train shape: (29275, 14)
+Val shape: (9758, 14)
+Numeric features: 6
+Categorical features: 7
+Preprocessor saved as preprocessor.pkl

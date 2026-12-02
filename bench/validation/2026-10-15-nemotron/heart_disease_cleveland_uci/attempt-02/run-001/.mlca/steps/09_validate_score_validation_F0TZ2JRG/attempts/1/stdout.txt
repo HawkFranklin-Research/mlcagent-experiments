@@ -1,0 +1,2 @@
+Validation samples: 59
+Best model: logistic (ROC AUC = 1.0000)

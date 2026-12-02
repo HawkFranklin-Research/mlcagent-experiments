@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/breast_cancer_diagnostic_uci/attempt-03/run-001/.mlca/steps/10_validate_score_validation_HWCVZ29M/attempts/2/script.py", line 90, in <module>
+    pr_auc = average_precision_score(y_val, y_proba)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/breast_cancer_diagnostic_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/utils/_param_validation.py", line 218, in wrapper
+    return func(*args, **kwargs)
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/breast_cancer_diagnostic_uci/attempt-03/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/metrics/_ranking.py", line 268, in average_precision_score
+    raise ValueError(
+    ...<2 lines>...
+    )
+ValueError: pos_label=1 is not a valid label. It should be one of ['B' 'M']

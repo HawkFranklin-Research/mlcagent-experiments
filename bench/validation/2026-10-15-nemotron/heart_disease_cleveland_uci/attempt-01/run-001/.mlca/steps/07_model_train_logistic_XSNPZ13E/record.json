@@ -1,0 +1,1 @@
+{"facts":[],"figures":[],"metrics":[],"outputs":[{"caption":"","kind":"model","name":"model.pkl","path":".mlca/steps/07_model_train_logistic_XSNPZ13E/outputs/model.pkl","sha256":"2aa54f7fefaa068c878af8b6eb04cafa8daccbb844341c6d64f5b520789238ed","size":3674}],"step_id":"07_model_train_logistic_XSNPZ13E","wall_time_s":31.02638434000005}

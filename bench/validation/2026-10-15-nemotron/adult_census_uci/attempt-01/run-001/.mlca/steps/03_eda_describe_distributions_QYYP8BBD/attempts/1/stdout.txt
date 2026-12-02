@@ -1,0 +1,4 @@
+Features: 13 (6 numeric, 7 categorical)
+Rows: 48794
+Target classes: 2
+Saved distributions.csv with 150 summary rows

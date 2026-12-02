@@ -1,0 +1,2 @@
+Features: 14 (num:14, cat:0)
+Train shape: (181, 14), Val shape: (59, 14)

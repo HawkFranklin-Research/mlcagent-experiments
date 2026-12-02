@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/steps/10_validate_score_validation_BWJYMXS5/attempts/1/script.py", line 6, in <module>
+    from sklearn.metrics import (
+    ...<4 lines>...
+    )
+ImportError: cannot import name 'label_binarize' from 'sklearn.metrics' (/home/prime/Documents/github/mlca-paper-codebases/mlcagent-experiments/bench/validation/2026-10-15-nemotron/dry_bean_uci/attempt-02/run-001/.mlca/env/lib/python3.13/site-packages/sklearn/metrics/__init__.py)

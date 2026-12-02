@@ -1,0 +1,24 @@
+# Content v0.2.0 (2026-10-06). Keep it short: see docs/templates.md, 'Writing content'.
+id: score_test
+event: test
+title: Score the frozen model on test rows
+params: {}
+prompt: |
+  Do: frozen model = best validation C-index unless the author chose otherwise; C-index with 95% bootstrap CI (1000 resamples, seed).
+  Save: test_metrics.csv (metric, value, ci_low, ci_high).
+  Record: metric c_index on test with ci; fact test_c_index (source test_metrics.csv).
+inputs:
+- ref: train
+- ref: val
+- ref: prior_outputs
+- ref: test
+outputs:
+- name: test_metrics.csv
+  kind: table
+  required: true
+fact_candidates:
+- test_c_index
+reads_test: true
+timeout_s: 300
+methods_text: The frozen model was evaluated once on the locked test partition with bootstrap confidence intervals.
+builtin: null

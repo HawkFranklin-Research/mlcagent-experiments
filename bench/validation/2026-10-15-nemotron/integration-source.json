@@ -1,0 +1,23 @@
+{
+  "base_commit": "387d277d76ed1fbaf9f70e436aee2eefae13de82",
+  "patch_sha256": "b8f49dedaa2ba4b7a6e37837a32336bf8493672764afbf8490bca4e60dffc4e8",
+  "patch_file": "integration.patch",
+  "includes": "generic implementation fixes, permanent regression tests, changelog and decisions",
+  "applied_to_main_checkout": true,
+  "applied_utc": "2026-10-14T22:35:09.143598+00:00",
+  "files_identical_to_tested_checkout": [
+    "CHANGELOG.md",
+    "docs/DECISIONS.md",
+    "src/mlca/privacy/rows.py",
+    "src/mlca/roles/prompts/worker_repair.md",
+    "src/mlca/roles/prompts/worker_write.md",
+    "src/mlca/roles/worker.py",
+    "src/mlca/runner/run_step.py",
+    "src/mlca/runner/static_checks.py",
+    "src/mlca_runtime/__init__.py",
+    "tests/unit/test_row_fingerprints.py",
+    "tests/unit/test_smoke_fixes.py",
+    "tests/unit/test_worker_runtime_api.py",
+    "tests/unit/test_runtime_json_scalars.py"
+  ]
+}

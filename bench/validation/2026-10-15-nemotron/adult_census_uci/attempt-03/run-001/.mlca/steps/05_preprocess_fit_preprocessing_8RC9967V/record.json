@@ -1,0 +1,1 @@
+{"facts":[],"figures":[],"metrics":[],"outputs":[{"caption":"","kind":"model","name":"preprocessor.pkl","path":".mlca/steps/05_preprocess_fit_preprocessing_8RC9967V/outputs/preprocessor.pkl","sha256":"bfeec7fbfc658f9d4d217b528532934245a99dbbbed678f18a8cf1fa8965f20f","size":4231}],"step_id":"05_preprocess_fit_preprocessing_8RC9967V","wall_time_s":29.627628407999964}

@@ -1,0 +1,3 @@
+Train features shape: (411, 8)
+Val features shape: (137, 8)
+Val transformed shape: (137, 12)
